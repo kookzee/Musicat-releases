@@ -1,6 +1,6 @@
 {
- "version": "1.2.0",
- "apk": "Musicat-1.2.0.apk",
+ "version": "1.2.1",
+ "apk": "Musicat-1.2.1.apk",
  "size": 18893046,
- "notes": "- Écouter ensemble : chaque titre n'est plus téléchargé qu'une seule fois (fini les doublons)\n- Les titres déjà reçus lors d'une session précédente sont réutilisés"
+ "notes": "- Les nouvelles versions sont vues tout de suite (avant, il fallait parfois attendre 5 minutes)\n- Écouter ensemble : chaque titre n'est téléchargé qu'une fois"
 }
