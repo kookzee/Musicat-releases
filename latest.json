@@ -1,6 +1,6 @@
 {
- "version": "1.1.7",
- "apk": "Musicat-1.1.7.apk",
- "size": 18892490,
- "notes": "- Ton pseudo : Réglages › Profil (et au premier lancement). C'est lui que tes potes voient dans Écouter ensemble et les duels"
+ "version": "1.1.8",
+ "apk": "Musicat-1.1.8.apk",
+ "size": 18892798,
+ "notes": "- Économie d'énergie : 3 niveaux (Désactivée / Économie / Ultra). Ultra coupe toutes les animations\n- Musicat passe en Économie tout seul quand le téléphone est en économie d'énergie\n- Moins de batterie pour tout le monde : l'analyse du son ne tourne plus quand aucun visuel ne l'affiche"
 }
