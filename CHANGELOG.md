@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.7
+
+Correction « Sauter les silences » : quand il est coupé, plus rien n'est enlevé (il restait actif) · Il ne raccourcit plus que les vrais blancs, jamais une voix douce ni une fin en fondu · Corrige un plantage qui faisait sauter la fin des titres
+
 ## 1.4.6
 
 Éditeur de tags et scanner QR en vraies pages (plus d'écran coupé) · Mini-lecteur : glisser sur le côté pour changer de titre · Story vidéo : aperçu animé avec le son avant de créer · Égaliseur : spectre en direct derrière la courbe · Accueil : carte Reprendre (livre audio, podcast, long mix) · Recherche : filtres Titres / Albums / Artistes / Paroles · Paramètres › Affichage : choisir et ordonner les rubriques de l'accueil · Liste des fonctionnalités aussi en anglais

@@ -1,11 +1,11 @@
 {
- "version": "1.4.6",
- "apk": "Musicat-1.4.6.apk",
- "size": 23498884,
- "sha256": "ed6c67dd2af18404cc1afe0776b66f729fa6a2e142c8c9ebf2188aa737c8ebd1",
- "notes": "Éditeur de tags et scanner QR en vraies pages (plus d'écran coupé) · Mini-lecteur : glisser sur le côté pour changer de titre · Story vidéo : aperçu animé avec le son avant de créer · Égaliseur : spectre en direct derrière la courbe · Accueil : carte Reprendre (livre audio, podcast, long mix) · Recherche : filtres Titres / Albums / Artistes / Paroles · Paramètres › Affichage : choisir et ordonner les rubriques de l'accueil · Liste des fonctionnalités aussi en anglais",
+ "version": "1.4.7",
+ "apk": "Musicat-1.4.7.apk",
+ "size": 23499184,
+ "sha256": "608f019ee7a5ca138b8a1110fedd97dc39d5e89969effb50ada7eec46bc93d56",
+ "notes": "Correction « Sauter les silences » : quand il est coupé, plus rien n'est enlevé (il restait actif) · Il ne raccourcit plus que les vrais blancs, jamais une voix douce ni une fin en fondu · Corrige un plantage qui faisait sauter la fin des titres",
  "previous": {
-  "version": "1.4.5",
-  "apk": "Musicat-1.4.5.apk"
+  "version": "1.4.6",
+  "apk": "Musicat-1.4.6.apk"
  }
 }

@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 1.4.6](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.6.apk)
+### ⬇️ [Télécharger Musicat 1.4.7](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.7.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 1.4.6
-Éditeur de tags et scanner QR en vraies pages (plus d'écran coupé) · Mini-lecteur : glisser sur le côté pour changer de titre · Story vidéo : aperçu animé avec le son avant de créer · Égaliseur : spectre en direct derrière la courbe · Accueil : carte Reprendre (livre audio, podcast, long mix) · Recherche : filtres Titres / Albums / Artistes / Paroles · Paramètres › Affichage : choisir et ordonner les rubriques de l'accueil · Liste des fonctionnalités aussi en anglais
+## Nouveautés de la 1.4.7
+Correction « Sauter les silences » : quand il est coupé, plus rien n'est enlevé (il restait actif) · Il ne raccourcit plus que les vrais blancs, jamais une voix douce ni une fin en fondu · Corrige un plantage qui faisait sauter la fin des titres
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 1.4.5](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.5.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 1.4.6](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.6.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
