@@ -1,6 +1,6 @@
 {
- "version": "1.1.2",
- "apk": "Musicat-1.1.2.apk",
+ "version": "1.1.3",
+ "apk": "Musicat-1.1.3.apk",
  "size": 17100130,
- "notes": "- Bouton « Tout recharger » (Réglages › Bibliothèque, ou menu ⋮) pour tout relire depuis les fichiers\n- Renommer les fichiers : marche aussi quand seules les majuscules changent (réveil → Réveil)\n- Albums aux noms cassés réparés (« .mÄ¹Å¤nachopsis » → « .mōnachopsis ») et regroupés en un seul album"
+ "notes": "- Album .mōnachopsis : les 7 titres réunis (les noms abîmés trois fois de suite sont maintenant réparés)\n- « Nettoyer les titres » repropose les fichiers dont l'album était resté cassé, pour les réparer pour de bon"
 }
