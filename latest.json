@@ -1,11 +1,11 @@
 {
- "version": "1.4.4",
- "apk": "Musicat-1.4.4.apk",
- "size": 23450949,
- "sha256": "45ae07b202b1515552e8afd0e932af491fd63b24a2b615b0138742314d27c0ca",
- "notes": "Partager en image et Story vidéo deviennent de vraies pages de l'appli : la barre du haut et les boutons du bas s'affichent correctement",
+ "version": "1.4.5",
+ "apk": "Musicat-1.4.5.apk",
+ "size": 23474705,
+ "sha256": "1c37d37791aaf09164f5ef39617bdccb7fa7cba101209c9a43e680549aa21e92",
+ "notes": "Nouveau : Réglages › À propos › Toutes les fonctionnalités. Tout ce que Musicat sait faire, rangé par sections, avec une recherche. La liste est mise à jour à chaque version.",
  "previous": {
-  "version": "1.4.3",
-  "apk": "Musicat-1.4.3.apk"
+  "version": "1.4.4",
+  "apk": "Musicat-1.4.4.apk"
  }
 }

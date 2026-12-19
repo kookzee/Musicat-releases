@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.5
+
+Nouveau : Réglages › À propos › Toutes les fonctionnalités. Tout ce que Musicat sait faire, rangé par sections, avec une recherche. La liste est mise à jour à chaque version.
+
 ## 1.4.4
 
 Partager en image et Story vidéo deviennent de vraies pages de l'appli : la barre du haut et les boutons du bas s'affichent correctement

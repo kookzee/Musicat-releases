@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 1.4.4](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.4.apk)
+### ⬇️ [Télécharger Musicat 1.4.5](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.5.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 1.4.4
-Partager en image et Story vidéo deviennent de vraies pages de l'appli : la barre du haut et les boutons du bas s'affichent correctement
+## Nouveautés de la 1.4.5
+Nouveau : Réglages › À propos › Toutes les fonctionnalités. Tout ce que Musicat sait faire, rangé par sections, avec une recherche. La liste est mise à jour à chaque version.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Partager en image et Story vidéo deviennent de vraies pages de l'appli : la bar
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 1.4.3](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.3.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 1.4.4](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.4.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
