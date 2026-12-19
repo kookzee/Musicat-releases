@@ -1,6 +1,6 @@
 {
- "version": "1.3.6",
- "apk": "Musicat-1.3.6.apk",
- "size": 23433666,
- "notes": "Appli plus légère (37 → 23 Mo) et démarrage plus fluide. Bug corrigé : plantage possible sur Android 8.0 avec l'écran verrouillé Musicat. Vibrations au toucher (désactivables, 3 forces). Nouveau : GROSSE BASSE, le téléphone vibre sur les basses (Réglages › Son). Bibliothèque plus compacte en paysage."
+ "version": "1.3.7",
+ "apk": "Musicat-1.3.7.apk",
+ "size": 23434046,
+ "notes": "Bibliothèque à jour toute seule (un MP3 téléchargé apparaît en quelques secondes), couvertures de playlist en mosaïque de 4 pochettes, résumé de ta semaine le dimanche soir, option « Libérer la mémoire » (désactivée par défaut)."
 }
