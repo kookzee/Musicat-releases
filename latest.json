@@ -1,11 +1,11 @@
 {
- "version": "1.4.2",
- "apk": "Musicat-1.4.2.apk",
- "size": 23450849,
- "sha256": "6260da0463f6d8641e48fc4b7d65b829fe1de8a9bdd801d88c5f53d825a5775f",
- "notes": "Correction : le bouton « Créer la vidéo » (et le bas de l'écran Partager en image) n'est plus caché sous la barre de navigation",
+ "version": "1.4.3",
+ "apk": "Musicat-1.4.3.apk",
+ "size": 23450909,
+ "sha256": "8945ad0402c321ce250c18c46dcd398e9892c5fcb1c83835bae5035fa9cd8b78",
+ "notes": "Correction (2e essai) : les écrans Partager en image, Story vidéo et l'éditeur de tags couvrent maintenant tout l'écran, les boutons du bas ne débordent plus",
  "previous": {
-  "version": "1.4.1",
-  "apk": "Musicat-1.4.1.apk"
+  "version": "1.4.2",
+  "apk": "Musicat-1.4.2.apk"
  }
 }

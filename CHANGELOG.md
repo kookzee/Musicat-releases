@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.3
+
+Correction (2e essai) : les écrans Partager en image, Story vidéo et l'éditeur de tags couvrent maintenant tout l'écran, les boutons du bas ne débordent plus
+
 ## 1.4.2
 
 Correction : le bouton « Créer la vidéo » (et le bas de l'écran Partager en image) n'est plus caché sous la barre de navigation
