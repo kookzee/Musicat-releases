@@ -1,6 +1,6 @@
 {
- "version": "1.3.5",
- "apk": "Musicat-1.3.5.apk",
- "size": 37115509,
- "notes": "Le chat remplace la note dans la barre d'état. Mode clair corrigé (barre A-Z, égaliseur, curseurs). Les titres trop longs défilent. Gros texte : plus de chiffres coupés. Bibliothèque de 5000 titres plus rapide (tri, stats en arrière-plan, recherche). Tâches de fond mieux rangées. Paysage : 2 colonnes de titres, paroles à côté de la pochette. Meilleures descriptions pour TalkBack."
+ "version": "1.3.6",
+ "apk": "Musicat-1.3.6.apk",
+ "size": 23433666,
+ "notes": "Appli plus légère (37 → 23 Mo) et démarrage plus fluide. Bug corrigé : plantage possible sur Android 8.0 avec l'écran verrouillé Musicat. Vibrations au toucher (désactivables, 3 forces). Nouveau : GROSSE BASSE, le téléphone vibre sur les basses (Réglages › Son). Bibliothèque plus compacte en paysage."
 }
