@@ -1,6 +1,6 @@
 {
- "version": "1.1.9",
- "apk": "Musicat-1.1.9.apk",
- "size": 18893042,
- "notes": "- Scanner une playlist › Depuis la galerie : lit les QR codes reçus en image (plusieurs d'un coup pour les longues playlists)\n- Bouton « Envoyer en image » sur le QR code d'une playlist"
+ "version": "1.2.0",
+ "apk": "Musicat-1.2.0.apk",
+ "size": 18893046,
+ "notes": "- Écouter ensemble : chaque titre n'est plus téléchargé qu'une seule fois (fini les doublons)\n- Les titres déjà reçus lors d'une session précédente sont réutilisés"
 }
