@@ -1,6 +1,6 @@
 {
- "version": "1.1.8",
- "apk": "Musicat-1.1.8.apk",
- "size": 18892798,
- "notes": "- Économie d'énergie : 3 niveaux (Désactivée / Économie / Ultra). Ultra coupe toutes les animations\n- Musicat passe en Économie tout seul quand le téléphone est en économie d'énergie\n- Moins de batterie pour tout le monde : l'analyse du son ne tourne plus quand aucun visuel ne l'affiche"
+ "version": "1.1.9",
+ "apk": "Musicat-1.1.9.apk",
+ "size": 18893042,
+ "notes": "- Scanner une playlist › Depuis la galerie : lit les QR codes reçus en image (plusieurs d'un coup pour les longues playlists)\n- Bouton « Envoyer en image » sur le QR code d'une playlist"
 }
