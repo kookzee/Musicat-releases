@@ -1,0 +1,103 @@
+# Musicat — toutes les nouveautés
+
+## 1.3.8
+
+Mises à jour plus sûres : le téléchargement continue même si tu quittes l'écran (progression dans une notification), le fichier est vérifié avant l'installation, les anciennes mises à jour sont effacées. « Plus tard » te reprévient dans 3 jours. Avertissement en 4G/5G. Nouveau : « Quoi de neuf » après chaque mise à jour et toutes les nouveautés dans Réglages › À propos. Réveil : bandeau si Android risque de le retarder.
+
+## 1.3.7
+
+Bibliothèque à jour toute seule (un MP3 téléchargé apparaît en quelques secondes), couvertures de playlist en mosaïque de 4 pochettes, résumé de ta semaine le dimanche soir, option « Libérer la mémoire » (désactivée par défaut).
+
+## 1.3.6
+
+Appli plus légère (37 → 23 Mo) et démarrage plus fluide. Bug corrigé : plantage possible sur Android 8.0 avec l'écran verrouillé Musicat. Vibrations au toucher (désactivables, 3 forces). Nouveau : GROSSE BASSE, le téléphone vibre sur les basses (Réglages › Son). Bibliothèque plus compacte en paysage.
+
+## 1.3.5
+
+Le chat remplace la note dans la barre d'état. Mode clair corrigé (barre A-Z, égaliseur, curseurs). Les titres trop longs défilent. Gros texte : plus de chiffres coupés. Bibliothèque de 5000 titres plus rapide (tri, stats en arrière-plan, recherche). Tâches de fond mieux rangées. Paysage : 2 colonnes de titres, paroles à côté de la pochette. Meilleures descriptions pour TalkBack.
+
+## 1.3.4
+
+Barre A-Z : toutes les lettres jusqu'au Z, même avec le grand texte du téléphone
+
+## 1.3.3
+
+Playlists protégées des coupures, bouton Annuler, pochette qui s'envole, retour prédictif, thème Fond d'écran, lecteur en paysage, zoom des paroles, chats des écrans vides
+
+## 1.3.2
+
+Bulle flottante refaite : pochette qui tourne, anneau de progression, titre affiché, glisser sur le ✕ pour fermer
+
+## 1.3.1
+
+Stabilité et look : rapports de plantage par mail, mode sans échec, réglages en catégories avec recherche, pochettes colorées, lecteur rééquilibré, chargements animés, 7 animations de démarrage
+
+## 1.3.0
+
+Boutons de notification au choix, masquer un titre, dossiers de playlists, titre du jour, paroles synchronisées faites maison, traduction des paroles, accords de guitare, cast vers enceinte/TV, infos auto (MusicBrainz), verrou enfant
+
+## 1.2.2
+
+- Scanner : les boutons ne passent plus sous la barre de navigation, et « Depuis la galerie » est un gros bouton
+
+## 1.2.1
+
+- Les nouvelles versions sont vues tout de suite (avant, il fallait parfois attendre 5 minutes)
+- Écouter ensemble : chaque titre n'est téléchargé qu'une fois
+
+## 1.2.0
+
+- Écouter ensemble : chaque titre n'est plus téléchargé qu'une seule fois (fini les doublons)
+- Les titres déjà reçus lors d'une session précédente sont réutilisés
+
+## 1.1.9
+
+- Scanner une playlist › Depuis la galerie : lit les QR codes reçus en image (plusieurs d'un coup pour les longues playlists)
+- Bouton « Envoyer en image » sur le QR code d'une playlist
+
+## 1.1.8
+
+- Économie d'énergie : 3 niveaux (Désactivée / Économie / Ultra). Ultra coupe toutes les animations
+- Musicat passe en Économie tout seul quand le téléphone est en économie d'énergie
+- Moins de batterie pour tout le monde : l'analyse du son ne tourne plus quand aucun visuel ne l'affiche
+
+## 1.1.7
+
+- Ton pseudo : Réglages › Profil (et au premier lancement). C'est lui que tes potes voient dans Écouter ensemble et les duels
+
+## 1.1.6
+
+- Nouveau scanner de playlist : la caméra reste ouverte et coche chaque QR code au fil du défilement (fini le blocage à 2/4)
+- Musicat demande l'accès à la caméra la première fois (sinon, l'ancien scanner Google est utilisé)
+
+## 1.1.5
+
+- Mode Détente › Pochette : fais-la tourner au doigt, retourne-la (un vinyle tourne au dos)
+- Un petit secret caché dans Réglages › À propos 🤘
+- QR codes des longues playlists plus faciles à scanner (moins denses, défilent moins vite)
+
+## 1.1.4
+
+- Longues playlists : plusieurs QR codes qui défilent tout seuls, le scanner se rouvre jusqu'à les avoir tous
+- Plus de limite de 85 titres
+
+## 1.1.3
+
+- Album .mōnachopsis : les 7 titres réunis (les noms abîmés trois fois de suite sont maintenant réparés)
+- « Nettoyer les titres » repropose les fichiers dont l'album était resté cassé, pour les réparer pour de bon
+
+## 1.1.2
+
+- Bouton « Tout recharger » (Réglages › Bibliothèque, ou menu ⋮) pour tout relire depuis les fichiers
+- Renommer les fichiers : marche aussi quand seules les majuscules changent (réveil → Réveil)
+- Albums aux noms cassés réparés (« .mÄ¹Å¤nachopsis » → « .mōnachopsis ») et regroupés en un seul album
+
+## 1.1.1
+
+- Mises à jour directement depuis l'appli (Réglages › Mises à jour)
+- Souvenirs : « il y a un an jour pour jour » et notes perso sur tes titres
+- Karaoké : enlever la voix
+- Livres audio : chapitres, -10 s / +30 s, temps restant, vitesse retenue
+- Écouter ensemble : les invités proposent des titres
+- Sauvegarde automatique chaque semaine
+- Titres aux accents cassés et pochettes à bandes corrigés

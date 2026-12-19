@@ -1,6 +1,11 @@
 {
- "version": "1.3.7",
- "apk": "Musicat-1.3.7.apk",
- "size": 23434046,
- "notes": "Bibliothèque à jour toute seule (un MP3 téléchargé apparaît en quelques secondes), couvertures de playlist en mosaïque de 4 pochettes, résumé de ta semaine le dimanche soir, option « Libérer la mémoire » (désactivée par défaut)."
+ "version": "1.3.8",
+ "apk": "Musicat-1.3.8.apk",
+ "size": 23453433,
+ "sha256": "745da24fa57eb8607482138f4c69bee6836caa766b7f77ae3fcb16e79bb2b42d",
+ "notes": "Mises à jour plus sûres : le téléchargement continue même si tu quittes l'écran (progression dans une notification), le fichier est vérifié avant l'installation, les anciennes mises à jour sont effacées. « Plus tard » te reprévient dans 3 jours. Avertissement en 4G/5G. Nouveau : « Quoi de neuf » après chaque mise à jour et toutes les nouveautés dans Réglages › À propos. Réveil : bandeau si Android risque de le retarder.",
+ "previous": {
+  "version": "1.3.7",
+  "apk": "Musicat-1.3.7.apk"
+ }
 }
