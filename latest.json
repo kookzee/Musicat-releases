@@ -1,6 +1,6 @@
 {
- "version": "1.1.1",
- "apk": "Musicat-1.1.1.apk",
- "size": 17099938,
- "notes": "- Mises à jour directement depuis l'appli (Réglages › Mises à jour)\n- Souvenirs : « il y a un an jour pour jour » et notes perso sur tes titres\n- Karaoké : enlever la voix\n- Livres audio : chapitres, -10 s / +30 s, temps restant, vitesse retenue\n- Écouter ensemble : les invités proposent des titres\n- Sauvegarde automatique chaque semaine\n- Titres aux accents cassés et pochettes à bandes corrigés"
+ "version": "1.1.2",
+ "apk": "Musicat-1.1.2.apk",
+ "size": 17100130,
+ "notes": "- Bouton « Tout recharger » (Réglages › Bibliothèque, ou menu ⋮) pour tout relire depuis les fichiers\n- Renommer les fichiers : marche aussi quand seules les majuscules changent (réveil → Réveil)\n- Albums aux noms cassés réparés (« .mÄ¹Å¤nachopsis » → « .mōnachopsis ») et regroupés en un seul album"
 }
