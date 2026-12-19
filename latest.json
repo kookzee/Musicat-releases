@@ -1,6 +1,6 @@
 {
- "version": "1.1.5",
- "apk": "Musicat-1.1.5.apk",
- "size": 17133326,
- "notes": "- Mode Détente › Pochette : fais-la tourner au doigt, retourne-la (un vinyle tourne au dos)\n- Un petit secret caché dans Réglages › À propos 🤘\n- QR codes des longues playlists plus faciles à scanner (moins denses, défilent moins vite)"
+ "version": "1.1.6",
+ "apk": "Musicat-1.1.6.apk",
+ "size": 18892262,
+ "notes": "- Nouveau scanner de playlist : la caméra reste ouverte et coche chaque QR code au fil du défilement (fini le blocage à 2/4)\n- Musicat demande l'accès à la caméra la première fois (sinon, l'ancien scanner Google est utilisé)"
 }
