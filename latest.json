@@ -1,6 +1,6 @@
 {
- "version": "1.2.1",
- "apk": "Musicat-1.2.1.apk",
- "size": 18893046,
- "notes": "- Les nouvelles versions sont vues tout de suite (avant, il fallait parfois attendre 5 minutes)\n- Écouter ensemble : chaque titre n'est téléchargé qu'une fois"
+ "version": "1.2.2",
+ "apk": "Musicat-1.2.2.apk",
+ "size": 18893042,
+ "notes": "- Scanner : les boutons ne passent plus sous la barre de navigation, et « Depuis la galerie » est un gros bouton"
 }
