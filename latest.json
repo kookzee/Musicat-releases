@@ -1,6 +1,6 @@
 {
- "version": "1.1.4",
- "apk": "Musicat-1.1.4.apk",
- "size": 17116802,
- "notes": "- Longues playlists : plusieurs QR codes qui défilent tout seuls, le scanner se rouvre jusqu'à les avoir tous\n- Plus de limite de 85 titres"
+ "version": "1.1.5",
+ "apk": "Musicat-1.1.5.apk",
+ "size": 17133326,
+ "notes": "- Mode Détente › Pochette : fais-la tourner au doigt, retourne-la (un vinyle tourne au dos)\n- Un petit secret caché dans Réglages › À propos 🤘\n- QR codes des longues playlists plus faciles à scanner (moins denses, défilent moins vite)"
 }
