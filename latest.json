@@ -1,6 +1,6 @@
 {
- "version": "1.3.2",
- "apk": "Musicat-1.3.2.apk",
- "size": 37064405,
- "notes": "Bulle flottante refaite : pochette qui tourne, anneau de progression, titre affiché, glisser sur le ✕ pour fermer"
+ "version": "1.3.3",
+ "apk": "Musicat-1.3.3.apk",
+ "size": 37099109,
+ "notes": "Playlists protégées des coupures, bouton Annuler, pochette qui s'envole, retour prédictif, thème Fond d'écran, lecteur en paysage, zoom des paroles, chats des écrans vides"
 }
