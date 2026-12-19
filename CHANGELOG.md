@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.4
+
+Partager en image et Story vidéo deviennent de vraies pages de l'appli : la barre du haut et les boutons du bas s'affichent correctement
+
 ## 1.4.3
 
 Correction (2e essai) : les écrans Partager en image, Story vidéo et l'éditeur de tags couvrent maintenant tout l'écran, les boutons du bas ne débordent plus

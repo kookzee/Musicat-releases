@@ -1,11 +1,11 @@
 {
- "version": "1.4.3",
- "apk": "Musicat-1.4.3.apk",
- "size": 23450909,
- "sha256": "8945ad0402c321ce250c18c46dcd398e9892c5fcb1c83835bae5035fa9cd8b78",
- "notes": "Correction (2e essai) : les écrans Partager en image, Story vidéo et l'éditeur de tags couvrent maintenant tout l'écran, les boutons du bas ne débordent plus",
+ "version": "1.4.4",
+ "apk": "Musicat-1.4.4.apk",
+ "size": 23450949,
+ "sha256": "45ae07b202b1515552e8afd0e932af491fd63b24a2b615b0138742314d27c0ca",
+ "notes": "Partager en image et Story vidéo deviennent de vraies pages de l'appli : la barre du haut et les boutons du bas s'affichent correctement",
  "previous": {
-  "version": "1.4.2",
-  "apk": "Musicat-1.4.2.apk"
+  "version": "1.4.3",
+  "apk": "Musicat-1.4.3.apk"
  }
 }
