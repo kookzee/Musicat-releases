@@ -1,11 +1,11 @@
 {
- "version": "1.4.5",
- "apk": "Musicat-1.4.5.apk",
- "size": 23474705,
- "sha256": "1c37d37791aaf09164f5ef39617bdccb7fa7cba101209c9a43e680549aa21e92",
- "notes": "Nouveau : Réglages › À propos › Toutes les fonctionnalités. Tout ce que Musicat sait faire, rangé par sections, avec une recherche. La liste est mise à jour à chaque version.",
+ "version": "1.4.6",
+ "apk": "Musicat-1.4.6.apk",
+ "size": 23498884,
+ "sha256": "ed6c67dd2af18404cc1afe0776b66f729fa6a2e142c8c9ebf2188aa737c8ebd1",
+ "notes": "Éditeur de tags et scanner QR en vraies pages (plus d'écran coupé) · Mini-lecteur : glisser sur le côté pour changer de titre · Story vidéo : aperçu animé avec le son avant de créer · Égaliseur : spectre en direct derrière la courbe · Accueil : carte Reprendre (livre audio, podcast, long mix) · Recherche : filtres Titres / Albums / Artistes / Paroles · Paramètres › Affichage : choisir et ordonner les rubriques de l'accueil · Liste des fonctionnalités aussi en anglais",
  "previous": {
-  "version": "1.4.4",
-  "apk": "Musicat-1.4.4.apk"
+  "version": "1.4.5",
+  "apk": "Musicat-1.4.5.apk"
  }
 }

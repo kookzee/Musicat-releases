@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.6
+
+Éditeur de tags et scanner QR en vraies pages (plus d'écran coupé) · Mini-lecteur : glisser sur le côté pour changer de titre · Story vidéo : aperçu animé avec le son avant de créer · Égaliseur : spectre en direct derrière la courbe · Accueil : carte Reprendre (livre audio, podcast, long mix) · Recherche : filtres Titres / Albums / Artistes / Paroles · Paramètres › Affichage : choisir et ordonner les rubriques de l'accueil · Liste des fonctionnalités aussi en anglais
+
 ## 1.4.5
 
 Nouveau : Réglages › À propos › Toutes les fonctionnalités. Tout ce que Musicat sait faire, rangé par sections, avec une recherche. La liste est mise à jour à chaque version.
