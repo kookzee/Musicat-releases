@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.3.9
+
+Le réveil musical a été retiré (un réveil déjà programmé est annulé). L'appli demande 3 autorisations de moins.
+
 ## 1.3.8
 
 Mises à jour plus sûres : le téléchargement continue même si tu quittes l'écran (progression dans une notification), le fichier est vérifié avant l'installation, les anciennes mises à jour sont effacées. « Plus tard » te reprévient dans 3 jours. Avertissement en 4G/5G. Nouveau : « Quoi de neuf » après chaque mise à jour et toutes les nouveautés dans Réglages › À propos. Réveil : bandeau si Android risque de le retarder.
