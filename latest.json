@@ -1,11 +1,11 @@
 {
- "version": "1.4.0",
- "apk": "Musicat-1.4.0.apk",
- "size": 23450661,
- "sha256": "d32294d5b9665fab57583bcc3e5fa98ff41b6fea2df7e13a686e037595e12033",
- "notes": "Nouvel onglet Accueil : bonjour perso, titre du jour, écoutés récemment, tes mix et ajouts récents\nStory vidéo refaite : le son + les paroles qui défilent en rythme, 4 dispositions (Pochette, Paroles défilantes, Vinyle qui tourne, Grand texte), 15 ou 30 s, départ à la ligne de ton choix\nEnvoi direct de la vidéo vers WhatsApp, Snapchat, Instagram, TikTok ou Facebook (si installés)\nTon mois en musique : le 1er du mois, une carte à partager (temps d'écoute, titre et artiste du mois), aussi sur l'Accueil pendant la 1re semaine\nParoles en mode concert : plein écran, gros texte, fond animé, l'écran reste allumé\nLecteur : un halo coloré qui bouge avec la musique (coupé en mode ultra économie)\nGlisse un titre vers la droite = lire juste après, vers la gauche = à la fin de la file (dans les albums, artistes, playlists et la recherche)\nRecherches récentes dans la recherche\nSauvegarde plus complète (titres masqués, BPM, vitesse et reprise des livres audio) et résumé avant de restaurer",
+ "version": "1.4.1",
+ "apk": "Musicat-1.4.1.apk",
+ "size": 23450797,
+ "sha256": "071b20a45e84b3d9fc2b0f7d250ed66208f6729465d3c64dddd21afa9919933f",
+ "notes": "Nouveau bouton Partager en haut du lecteur : tu choisis Image (carte avec pochette et paroles) ou Vidéo (story avec le son et les paroles)",
  "previous": {
-  "version": "1.3.9",
-  "apk": "Musicat-1.3.9.apk"
+  "version": "1.4.0",
+  "apk": "Musicat-1.4.0.apk"
  }
 }

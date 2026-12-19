@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.1
+
+Nouveau bouton Partager en haut du lecteur : tu choisis Image (carte avec pochette et paroles) ou Vidéo (story avec le son et les paroles)
+
 ## 1.4.0
 
 Nouvel onglet Accueil : bonjour perso, titre du jour, écoutés récemment, tes mix et ajouts récents
