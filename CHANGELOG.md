@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.2
+
+Correction : le bouton « Créer la vidéo » (et le bas de l'écran Partager en image) n'est plus caché sous la barre de navigation
+
 ## 1.4.1
 
 Nouveau bouton Partager en haut du lecteur : tu choisis Image (carte avec pochette et paroles) ou Vidéo (story avec le son et les paroles)
