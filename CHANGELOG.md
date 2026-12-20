@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.7.0
+
+Duel en Wi-Fi pour tous les mini-jeux + son sur tous les téléphones ; Écouter ensemble : garder ou effacer les titres reçus
+
 ## 1.6.0
 
 Fiches album et artiste refaites (CD, compils, singles), filtre Albums/EP/Singles, carte Ensuite, titres zappés, montée et drop en Mode Détente

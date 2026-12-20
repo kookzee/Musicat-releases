@@ -1,11 +1,11 @@
 {
- "version": "1.6.0",
- "apk": "Musicat-1.6.0.apk",
- "size": 23570884,
- "sha256": "03c6dbbdc80690b319b91697d07557ec1d7c4a8b7935412301bc29a0d098ffe2",
- "notes": "Fiches album et artiste refaites (CD, compils, singles), filtre Albums/EP/Singles, carte Ensuite, titres zappés, montée et drop en Mode Détente",
+ "version": "1.7.0",
+ "apk": "Musicat-1.7.0.apk",
+ "size": 23587944,
+ "sha256": "bcdd7ee9485de5040ee6061f4595641c8d9078ec1283336150c4386cb94fc7c5",
+ "notes": "Duel en Wi-Fi pour tous les mini-jeux + son sur tous les téléphones ; Écouter ensemble : garder ou effacer les titres reçus",
  "previous": {
-  "version": "1.5.5",
-  "apk": "Musicat-1.5.5.apk"
+  "version": "1.6.0",
+  "apk": "Musicat-1.6.0.apk"
  }
 }
