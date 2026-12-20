@@ -1,11 +1,11 @@
 {
- "version": "1.4.8",
- "apk": "Musicat-1.4.8.apk",
- "size": 23517164,
- "sha256": "3d1be70d44d178019ffb4c411df4d4c4594777161a25cde7cf38dce8b7fc846c",
- "notes": "Podcasts et livres audio : reconnus tout seuls (dossier, genre) ou à la main · Réglage « Podcasts en aléatoire » : Jamais / Dans les playlists / Toujours (aléatoire, mix, file surprise, radio, titre du jour) · Jamais de podcast dans les jeux · Rubrique Podcasts (Paramètres › Écoute et accueil) · Badge 🎙️ · Option : ne pas compter les podcasts dans les stats",
+ "version": "1.4.9",
+ "apk": "Musicat-1.4.9.apk",
+ "size": 23517516,
+ "sha256": "a22fc094995d6a0a23509ab58cf4b8b46db246857bd8d54829d84f019c01bbf9",
+ "notes": "Onglet Podcasts (comme Titres) quand tu en as : ils ne sont plus mélangés à tes titres · Réglages › À propos : « Mises à jour » et « Vérifier automatiquement » séparés (plus d'interrupteur ambigu)",
  "previous": {
-  "version": "1.4.7",
-  "apk": "Musicat-1.4.7.apk"
+  "version": "1.4.8",
+  "apk": "Musicat-1.4.8.apk"
  }
 }

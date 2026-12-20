@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 1.4.8](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.8.apk)
+### ⬇️ [Télécharger Musicat 1.4.9](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.9.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 1.4.8
-Podcasts et livres audio : reconnus tout seuls (dossier, genre) ou à la main · Réglage « Podcasts en aléatoire » : Jamais / Dans les playlists / Toujours (aléatoire, mix, file surprise, radio, titre du jour) · Jamais de podcast dans les jeux · Rubrique Podcasts (Paramètres › Écoute et accueil) · Badge 🎙️ · Option : ne pas compter les podcasts dans les stats
+## Nouveautés de la 1.4.9
+Onglet Podcasts (comme Titres) quand tu en as : ils ne sont plus mélangés à tes titres · Réglages › À propos : « Mises à jour » et « Vérifier automatiquement » séparés (plus d'interrupteur ambigu)
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Podcasts et livres audio : reconnus tout seuls (dossier, genre) ou à la main ·
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 1.4.7](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.7.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 1.4.8](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.8.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

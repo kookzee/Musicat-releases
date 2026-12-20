@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.9
+
+Onglet Podcasts (comme Titres) quand tu en as : ils ne sont plus mélangés à tes titres · Réglages › À propos : « Mises à jour » et « Vérifier automatiquement » séparés (plus d'interrupteur ambigu)
+
 ## 1.4.8
 
 Podcasts et livres audio : reconnus tout seuls (dossier, genre) ou à la main · Réglage « Podcasts en aléatoire » : Jamais / Dans les playlists / Toujours (aléatoire, mix, file surprise, radio, titre du jour) · Jamais de podcast dans les jeux · Rubrique Podcasts (Paramètres › Écoute et accueil) · Badge 🎙️ · Option : ne pas compter les podcasts dans les stats
