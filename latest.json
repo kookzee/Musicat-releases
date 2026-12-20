@@ -1,11 +1,11 @@
 {
- "version": "1.4.9",
- "apk": "Musicat-1.4.9.apk",
- "size": 23517516,
- "sha256": "a22fc094995d6a0a23509ab58cf4b8b46db246857bd8d54829d84f019c01bbf9",
- "notes": "Onglet Podcasts (comme Titres) quand tu en as : ils ne sont plus mélangés à tes titres · Réglages › À propos : « Mises à jour » et « Vérifier automatiquement » séparés (plus d'interrupteur ambigu)",
+ "version": "1.5.0",
+ "apk": "Musicat-1.5.0.apk",
+ "size": 23534624,
+ "sha256": "07bb023f4dc56498d088a1a8505b06f6fad7d7919a8f6ded828e4cbe2f35120c",
+ "notes": "Mode Détente : 2 nouveaux visuels (Bokeh, Hyperespace), Voyage, Horloge, Respirer, titre façon cinéma, fondus. Minuteur corrigé (une ligne, +5 min). Finitions et perfs.",
  "previous": {
-  "version": "1.4.8",
-  "apk": "Musicat-1.4.8.apk"
+  "version": "1.4.9",
+  "apk": "Musicat-1.4.9.apk"
  }
 }

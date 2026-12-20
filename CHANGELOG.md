@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.5.0
+
+Mode Détente : 2 nouveaux visuels (Bokeh, Hyperespace), Voyage, Horloge, Respirer, titre façon cinéma, fondus. Minuteur corrigé (une ligne, +5 min). Finitions et perfs.
+
 ## 1.4.9
 
 Onglet Podcasts (comme Titres) quand tu en as : ils ne sont plus mélangés à tes titres · Réglages › À propos : « Mises à jour » et « Vérifier automatiquement » séparés (plus d'interrupteur ambigu)
