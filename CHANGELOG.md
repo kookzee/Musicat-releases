@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.8.1
+
+Téléchargement par lien retiré ; durée totale des playlists ; correctifs d'affichage (playlist vide, ligne Créer une playlist)
+
 ## 1.8.0
 
 Télécharger depuis un lien (MP3 direct, playlist .m3u, page de musique libre) avec pochette et paroles

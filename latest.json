@@ -1,11 +1,11 @@
 {
- "version": "1.8.0",
- "apk": "Musicat-1.8.0.apk",
- "size": 23605200,
- "sha256": "f3f08b0bedc96d4bb748e2533bc45c224d9ccbc745c2c9a11a3259c3abe3b6ee",
- "notes": "Télécharger depuis un lien (MP3 direct, playlist .m3u, page de musique libre) avec pochette et paroles",
+ "version": "1.8.1",
+ "apk": "Musicat-1.8.1.apk",
+ "size": 23588076,
+ "sha256": "50eb6044babd6eaf40ae138f57452c0f969b89875a718e05a2e76934a5179573",
+ "notes": "Téléchargement par lien retiré ; durée totale des playlists ; correctifs d'affichage (playlist vide, ligne Créer une playlist)",
  "previous": {
-  "version": "1.7.0",
-  "apk": "Musicat-1.7.0.apk"
+  "version": "1.8.0",
+  "apk": "Musicat-1.8.0.apk"
  }
 }
