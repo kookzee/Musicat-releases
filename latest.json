@@ -1,11 +1,11 @@
 {
- "version": "1.5.1",
- "apk": "Musicat-1.5.1.apk",
- "size": 23535564,
- "sha256": "5a1cf5f46736dc086bfa5e211cc5b2339a3f06ca95033b77f5a9da62318f9ea4",
- "notes": "Minuteur : option « Éteindre l'écran à la fin ». Mode Détente : visuels existants améliorés (Vagues avec lune, Sable en dunes, Aurore réaliste, Galaxie étoilée, grain fin), Bokeh retiré.",
+ "version": "1.5.2",
+ "apk": "Musicat-1.5.2.apk",
+ "size": 23592220,
+ "sha256": "55579b9265a8c06202f0f04f3119f74bad6e67b63f3ff589b901aeed24cddc32",
+ "notes": "Paroles qui jouent avec la musique (stop, speed up, slow down, rewind, chut). Sable, Vagues et Néon refaits. Puces des réglages qui ne se cassent plus.",
  "previous": {
-  "version": "1.5.0",
-  "apk": "Musicat-1.5.0.apk"
+  "version": "1.5.1",
+  "apk": "Musicat-1.5.1.apk"
  }
 }

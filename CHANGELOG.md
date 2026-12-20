@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.5.2
+
+Paroles qui jouent avec la musique (stop, speed up, slow down, rewind, chut). Sable, Vagues et Néon refaits. Puces des réglages qui ne se cassent plus.
+
 ## 1.5.1
 
 Minuteur : option « Éteindre l'écran à la fin ». Mode Détente : visuels existants améliorés (Vagues avec lune, Sable en dunes, Aurore réaliste, Galaxie étoilée, grain fin), Bokeh retiré.
