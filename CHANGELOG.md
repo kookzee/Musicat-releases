@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.6.0
+
+Fiches album et artiste refaites (CD, compils, singles), filtre Albums/EP/Singles, carte Ensuite, titres zappés, montée et drop en Mode Détente
+
 ## 1.5.5
 
 Les singles et les titres sans album ne comptent plus comme des albums
