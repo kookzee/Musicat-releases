@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.5.1
+
+Minuteur : option « Éteindre l'écran à la fin ». Mode Détente : visuels existants améliorés (Vagues avec lune, Sable en dunes, Aurore réaliste, Galaxie étoilée, grain fin), Bokeh retiré.
+
 ## 1.5.0
 
 Mode Détente : 2 nouveaux visuels (Bokeh, Hyperespace), Voyage, Horloge, Respirer, titre façon cinéma, fondus. Minuteur corrigé (une ligne, +5 min). Finitions et perfs.

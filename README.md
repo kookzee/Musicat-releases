@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 1.5.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.5.0.apk)
+### ⬇️ [Télécharger Musicat 1.5.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.5.1.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 1.5.0
-Mode Détente : 2 nouveaux visuels (Bokeh, Hyperespace), Voyage, Horloge, Respirer, titre façon cinéma, fondus. Minuteur corrigé (une ligne, +5 min). Finitions et perfs.
+## Nouveautés de la 1.5.1
+Minuteur : option « Éteindre l'écran à la fin ». Mode Détente : visuels existants améliorés (Vagues avec lune, Sable en dunes, Aurore réaliste, Galaxie étoilée, grain fin), Bokeh retiré.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Mode Détente : 2 nouveaux visuels (Bokeh, Hyperespace), Voyage, Horloge, Respir
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 1.4.9](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.4.9.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 1.5.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.5.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

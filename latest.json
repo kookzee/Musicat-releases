@@ -1,11 +1,11 @@
 {
- "version": "1.5.0",
- "apk": "Musicat-1.5.0.apk",
- "size": 23534624,
- "sha256": "07bb023f4dc56498d088a1a8505b06f6fad7d7919a8f6ded828e4cbe2f35120c",
- "notes": "Mode Détente : 2 nouveaux visuels (Bokeh, Hyperespace), Voyage, Horloge, Respirer, titre façon cinéma, fondus. Minuteur corrigé (une ligne, +5 min). Finitions et perfs.",
+ "version": "1.5.1",
+ "apk": "Musicat-1.5.1.apk",
+ "size": 23535564,
+ "sha256": "5a1cf5f46736dc086bfa5e211cc5b2339a3f06ca95033b77f5a9da62318f9ea4",
+ "notes": "Minuteur : option « Éteindre l'écran à la fin ». Mode Détente : visuels existants améliorés (Vagues avec lune, Sable en dunes, Aurore réaliste, Galaxie étoilée, grain fin), Bokeh retiré.",
  "previous": {
-  "version": "1.4.9",
-  "apk": "Musicat-1.4.9.apk"
+  "version": "1.5.0",
+  "apk": "Musicat-1.5.0.apk"
  }
 }
