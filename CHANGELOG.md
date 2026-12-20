@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.5.5
+
+Les singles et les titres sans album ne comptent plus comme des albums
+
 ## 1.5.4
 
 Le fondu enchaîné ne coupe plus les dernières paroles ; le quiz paroles démarre tout de suite

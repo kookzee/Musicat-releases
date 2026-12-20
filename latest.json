@@ -1,11 +1,11 @@
 {
- "version": "1.5.4",
- "apk": "Musicat-1.5.4.apk",
- "size": 23553288,
- "sha256": "7c9a8d5d2b6681f41d64327ba12c4586316d231a18305b8a7669513cf1622cea",
- "notes": "Le fondu enchaîné ne coupe plus les dernières paroles ; le quiz paroles démarre tout de suite",
+ "version": "1.5.5",
+ "apk": "Musicat-1.5.5.apk",
+ "size": 23553476,
+ "sha256": "a69ef7987cab3e92c9984d5aeb0c770f8326170abb252da099904f2291642669",
+ "notes": "Les singles et les titres sans album ne comptent plus comme des albums",
  "previous": {
-  "version": "1.5.3",
-  "apk": "Musicat-1.5.3.apk"
+  "version": "1.5.4",
+  "apk": "Musicat-1.5.4.apk"
  }
 }
