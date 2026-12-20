@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.8.0
+
+Télécharger depuis un lien (MP3 direct, playlist .m3u, page de musique libre) avec pochette et paroles
+
 ## 1.7.0
 
 Duel en Wi-Fi pour tous les mini-jeux + son sur tous les téléphones ; Écouter ensemble : garder ou effacer les titres reçus

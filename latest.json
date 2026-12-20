@@ -1,11 +1,11 @@
 {
- "version": "1.7.0",
- "apk": "Musicat-1.7.0.apk",
- "size": 23587944,
- "sha256": "bcdd7ee9485de5040ee6061f4595641c8d9078ec1283336150c4386cb94fc7c5",
- "notes": "Duel en Wi-Fi pour tous les mini-jeux + son sur tous les téléphones ; Écouter ensemble : garder ou effacer les titres reçus",
+ "version": "1.8.0",
+ "apk": "Musicat-1.8.0.apk",
+ "size": 23605200,
+ "sha256": "f3f08b0bedc96d4bb748e2533bc45c224d9ccbc745c2c9a11a3259c3abe3b6ee",
+ "notes": "Télécharger depuis un lien (MP3 direct, playlist .m3u, page de musique libre) avec pochette et paroles",
  "previous": {
-  "version": "1.6.0",
-  "apk": "Musicat-1.6.0.apk"
+  "version": "1.7.0",
+  "apk": "Musicat-1.7.0.apk"
  }
 }
