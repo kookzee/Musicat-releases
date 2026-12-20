@@ -1,11 +1,11 @@
 {
- "version": "1.4.7",
- "apk": "Musicat-1.4.7.apk",
- "size": 23499184,
- "sha256": "608f019ee7a5ca138b8a1110fedd97dc39d5e89969effb50ada7eec46bc93d56",
- "notes": "Correction « Sauter les silences » : quand il est coupé, plus rien n'est enlevé (il restait actif) · Il ne raccourcit plus que les vrais blancs, jamais une voix douce ni une fin en fondu · Corrige un plantage qui faisait sauter la fin des titres",
+ "version": "1.4.8",
+ "apk": "Musicat-1.4.8.apk",
+ "size": 23517164,
+ "sha256": "3d1be70d44d178019ffb4c411df4d4c4594777161a25cde7cf38dce8b7fc846c",
+ "notes": "Podcasts et livres audio : reconnus tout seuls (dossier, genre) ou à la main · Réglage « Podcasts en aléatoire » : Jamais / Dans les playlists / Toujours (aléatoire, mix, file surprise, radio, titre du jour) · Jamais de podcast dans les jeux · Rubrique Podcasts (Paramètres › Écoute et accueil) · Badge 🎙️ · Option : ne pas compter les podcasts dans les stats",
  "previous": {
-  "version": "1.4.6",
-  "apk": "Musicat-1.4.6.apk"
+  "version": "1.4.7",
+  "apk": "Musicat-1.4.7.apk"
  }
 }

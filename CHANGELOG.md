@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.4.8
+
+Podcasts et livres audio : reconnus tout seuls (dossier, genre) ou à la main · Réglage « Podcasts en aléatoire » : Jamais / Dans les playlists / Toujours (aléatoire, mix, file surprise, radio, titre du jour) · Jamais de podcast dans les jeux · Rubrique Podcasts (Paramètres › Écoute et accueil) · Badge 🎙️ · Option : ne pas compter les podcasts dans les stats
+
 ## 1.4.7
 
 Correction « Sauter les silences » : quand il est coupé, plus rien n'est enlevé (il restait actif) · Il ne raccourcit plus que les vrais blancs, jamais une voix douce ni une fin en fondu · Corrige un plantage qui faisait sauter la fin des titres
