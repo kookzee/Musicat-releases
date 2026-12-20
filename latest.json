@@ -1,11 +1,11 @@
 {
- "version": "1.5.2",
- "apk": "Musicat-1.5.2.apk",
- "size": 23592220,
- "sha256": "55579b9265a8c06202f0f04f3119f74bad6e67b63f3ff589b901aeed24cddc32",
- "notes": "Paroles qui jouent avec la musique (stop, speed up, slow down, rewind, chut). Sable, Vagues et Néon refaits. Puces des réglages qui ne se cassent plus.",
+ "version": "1.5.3",
+ "apk": "Musicat-1.5.3.apk",
+ "size": 23553084,
+ "sha256": "464ef19806f1731ef34cea38907fb14235c535cfd104baaa5e82a4c1840e138e",
+ "notes": "Mode Détente : les paroles commandent le visuel (stop fige l'image, speed up accélère, boom explose, light éclaire, dark assombrit…). La musique n'est plus touchée.",
  "previous": {
-  "version": "1.5.1",
-  "apk": "Musicat-1.5.1.apk"
+  "version": "1.5.2",
+  "apk": "Musicat-1.5.2.apk"
  }
 }

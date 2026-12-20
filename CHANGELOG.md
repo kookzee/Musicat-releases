@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.5.3
+
+Mode Détente : les paroles commandent le visuel (stop fige l'image, speed up accélère, boom explose, light éclaire, dark assombrit…). La musique n'est plus touchée.
+
 ## 1.5.2
 
 Paroles qui jouent avec la musique (stop, speed up, slow down, rewind, chut). Sable, Vagues et Néon refaits. Puces des réglages qui ne se cassent plus.
