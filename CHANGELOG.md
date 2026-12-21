@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.23.0
+
+1.23.0 : Vagues au refrain et au drop (gros rouleaux, phare, nuages, plancton lumineux), effets de paroles retravaillés (rayons de lumière, pause noir et blanc, flash photo), deux jeux en rythme dans le Mode Détente (Tunnel de lumière, Grille rythmique)
+
 ## 1.22.0
 
 Mode Détente interactif : vraie mer (ronds dans l'eau, sillage, lune au doigt), Mandala qui change de forme sous le doigt (tap = symétrie), Galaxie refaite (trou noir au doigt, tap = supernova), Néon qu'on dirige, ondes au tap partout. Nébuleuse plus douce au toucher. Aurore : nouveau ciel et montagnes.

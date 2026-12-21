@@ -1,11 +1,11 @@
 {
- "version": "1.22.0",
- "apk": "Musicat-1.22.0.apk",
- "size": 25417103,
- "sha256": "df38ca68b08c96c4555fe0f57af11e1123b078653247de3348276a47c06d7558",
- "notes": "Mode Détente interactif : vraie mer (ronds dans l'eau, sillage, lune au doigt), Mandala qui change de forme sous le doigt (tap = symétrie), Galaxie refaite (trou noir au doigt, tap = supernova), Néon qu'on dirige, ondes au tap partout. Nébuleuse plus douce au toucher. Aurore : nouveau ciel et montagnes.",
+ "version": "1.23.0",
+ "apk": "Musicat-1.23.0.apk",
+ "size": 25450803,
+ "sha256": "6eb56544adc7d13483b6dc430b3edb97e341efe8b81e03865c1c37fafd7af503",
+ "notes": "1.23.0 : Vagues au refrain et au drop (gros rouleaux, phare, nuages, plancton lumineux), effets de paroles retravaillés (rayons de lumière, pause noir et blanc, flash photo), deux jeux en rythme dans le Mode Détente (Tunnel de lumière, Grille rythmique)",
  "previous": {
-  "version": "1.21.0",
-  "apk": "Musicat-1.21.0.apk"
+  "version": "1.22.0",
+  "apk": "Musicat-1.22.0.apk"
  }
 }
