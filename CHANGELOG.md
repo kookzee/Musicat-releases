@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.17.0
+
+« Mon serveur » : ton serveur écrit la fin de chaque chanson pendant que le téléphone écrit le début, en même temps (jusqu'à 2× plus vite). Si le serveur ne répond pas, le téléphone fait tout seul.
+
 ## 1.16.0
 
 IA des paroles : 3 qualités (Rapide, Précise, Ultra précise), écoute seulement les passages chantés (plus rapide, moins de mots inventés), lignes douteuses retirées, rappel « pas juste à 100 % ». Accueil : les choix ne sortent plus de l'écran.
