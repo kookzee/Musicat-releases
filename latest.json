@@ -1,11 +1,11 @@
 {
- "version": "1.17.0",
- "apk": "Musicat-1.17.0.apk",
- "size": 25398481,
- "sha256": "c34a3c2ffc46edcc5fa8e2ed26117c063d0b26a3b61624eb8a33b5e308806a13",
- "notes": "« Mon serveur » : ton serveur écrit la fin de chaque chanson pendant que le téléphone écrit le début, en même temps (jusqu'à 2× plus vite). Si le serveur ne répond pas, le téléphone fait tout seul.",
+ "version": "1.18.0",
+ "apk": "Musicat-1.18.0.apk",
+ "size": 25382529,
+ "sha256": "78ebd7f7f4c4096710d8755d2e565b8b874178a7fd26905790b878dd0ee8ea7d",
+ "notes": "Duel et « Écouter ensemble » à distance (4G, chacun chez soi) avec un code de 6 lettres. Mode Détente : le nom du visuel ne passe plus par-dessus le titre. Réglage « Mon serveur » retiré.",
  "previous": {
-  "version": "1.16.0",
-  "apk": "Musicat-1.16.0.apk"
+  "version": "1.17.0",
+  "apk": "Musicat-1.17.0.apk"
  }
 }

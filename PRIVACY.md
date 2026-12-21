@@ -28,6 +28,12 @@ Aucun identifiant personnel (nom, e-mail, numéro de téléphone) n'est envoyé.
 « Écouter ensemble », le duel de blind test, l'envoi de playlists et la diffusion vers une enceinte ou une TV
 fonctionnent **directement entre appareils de ton réseau Wi-Fi**, sans passer par un serveur.
 
+**Jouer ou écouter à distance** : quand tu lances une partie de duel ou une session « Écouter ensemble »,
+l'appli demande aussi un code à distance au relais Musicat (node01.eternodes.fr). Si un ami tape ce code,
+vos échanges (messages de la partie, son des extraits, titres écoutés ensemble) passent par ce relais.
+Le relais les transmet tels quels, sans les lire ni les enregistrer, et oublie le code dès la fin de la partie.
+Comme tout serveur, il voit l'adresse IP des téléphones connectés ; elle n'est pas enregistrée.
+
 ## Rapport de plantage
 
 Si l'appli plante, elle peut te proposer d'envoyer le rapport par e-mail. Rien n'est envoyé sans que tu appuies

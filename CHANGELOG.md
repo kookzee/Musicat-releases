@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.18.0
+
+Duel et « Écouter ensemble » à distance (4G, chacun chez soi) avec un code de 6 lettres. Mode Détente : le nom du visuel ne passe plus par-dessus le titre. Réglage « Mon serveur » retiré.
+
 ## 1.17.0
 
 « Mon serveur » : ton serveur écrit la fin de chaque chanson pendant que le téléphone écrit le début, en même temps (jusqu'à 2× plus vite). Si le serveur ne répond pas, le téléphone fait tout seul.
