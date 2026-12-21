@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.23.3
+
+1.23.3 : Tunnel de lumière, nouvelles barrières rayées, nouvelles pièces étoilées et chat dessiné (le fond ne change pas)
+
 ## 1.23.2
 
 1.23.2 : nouveau style des jeux en rythme (aplats, contours, rayures de danger, compte à rebours 3-2-1, chat dessiné)

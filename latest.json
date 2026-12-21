@@ -1,11 +1,11 @@
 {
- "version": "1.23.2",
- "apk": "Musicat-1.23.2.apk",
- "size": 25467423,
- "sha256": "744ca078beccee38e58778d46d45e5222ec4a62206c32be6d6010881bbc0dee0",
- "notes": "1.23.2 : nouveau style des jeux en rythme (aplats, contours, rayures de danger, compte à rebours 3-2-1, chat dessiné)",
+ "version": "1.23.3",
+ "apk": "Musicat-1.23.3.apk",
+ "size": 25467443,
+ "sha256": "4cb756d7b9cccdda73880e4792708c600aa03c2d8626d3c0d3a4d82c7f30a1db",
+ "notes": "1.23.3 : Tunnel de lumière, nouvelles barrières rayées, nouvelles pièces étoilées et chat dessiné (le fond ne change pas)",
  "previous": {
-  "version": "1.23.1",
-  "apk": "Musicat-1.23.1.apk"
+  "version": "1.23.2",
+  "apk": "Musicat-1.23.2.apk"
  }
 }
