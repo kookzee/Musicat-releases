@@ -1,11 +1,11 @@
 {
- "version": "1.10.1",
- "apk": "Musicat-1.10.1.apk",
- "size": 23605300,
- "sha256": "32032d9fd5800603e59c12cef7c3426ea624c1d1ec54f8ce305b2eac51337bab",
- "notes": "Confort & finitions : une icône par badge, podium de fin de duel, indicateur de recherche Wi-Fi plus doux",
+ "version": "1.11.0",
+ "apk": "Musicat-1.11.0.apk",
+ "size": 23622024,
+ "sha256": "337c338ee5e8b399d98f8cf70139ea3b3074740d6b9c39b03131e0c1048d09f3",
+ "notes": "Rejoindre un duel ou une session « écouter ensemble » avec un code court à taper (en plus du QR code)",
  "previous": {
-  "version": "1.10.0",
-  "apk": "Musicat-1.10.0.apk"
+  "version": "1.10.1",
+  "apk": "Musicat-1.10.1.apk"
  }
 }

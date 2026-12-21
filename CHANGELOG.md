@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.11.0
+
+Rejoindre un duel ou une session « écouter ensemble » avec un code court à taper (en plus du QR code)
+
 ## 1.10.1
 
 Confort & finitions : une icône par badge, podium de fin de duel, indicateur de recherche Wi-Fi plus doux
