@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.23.4
+
+1.23.4 : Tunnel de lumière sans les tirets ni les cassures dans le fond, et une surprise cachée sur le chat en haut de l'accueil
+
 ## 1.23.3
 
 1.23.3 : Tunnel de lumière, nouvelles barrières rayées, nouvelles pièces étoilées et chat dessiné (le fond ne change pas)
