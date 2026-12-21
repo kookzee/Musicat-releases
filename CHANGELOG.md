@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.12.0
+
+1.12.0 : choisis ton animal (MusiCat, MusiDog, MusiRabbit… 10 animaux), mode anti-flash pour l'épilepsie, effets de paroles distincts (étoiles, cœurs, confettis, notes, étincelles) et sans délai en mode normal
+
 ## 1.11.0
 
 Rejoindre un duel ou une session « écouter ensemble » avec un code court à taper (en plus du QR code)

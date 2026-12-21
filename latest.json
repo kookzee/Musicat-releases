@@ -1,11 +1,11 @@
 {
- "version": "1.11.0",
- "apk": "Musicat-1.11.0.apk",
- "size": 23622024,
- "sha256": "337c338ee5e8b399d98f8cf70139ea3b3074740d6b9c39b03131e0c1048d09f3",
- "notes": "Rejoindre un duel ou une session « écouter ensemble » avec un code court à taper (en plus du QR code)",
+ "version": "1.12.0",
+ "apk": "Musicat-1.12.0.apk",
+ "size": 23623276,
+ "sha256": "3221afd9c69a2eb2782881cfc2ee3c5cd0424563f985c5df6ec76f0ae1c3da6e",
+ "notes": "1.12.0 : choisis ton animal (MusiCat, MusiDog, MusiRabbit… 10 animaux), mode anti-flash pour l'épilepsie, effets de paroles distincts (étoiles, cœurs, confettis, notes, étincelles) et sans délai en mode normal",
  "previous": {
-  "version": "1.10.1",
-  "apk": "Musicat-1.10.1.apk"
+  "version": "1.11.0",
+  "apk": "Musicat-1.11.0.apk"
  }
 }
