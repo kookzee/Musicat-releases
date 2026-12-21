@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.14.0
+
+Nouveau : l'IA écrit les paroles toute seule (sur le téléphone, synchronisées). Bouton « Écrire les paroles avec l'IA » quand un titre n'a pas de paroles, ou ⋮ sur l'écran des paroles.
+
 ## 1.13.0
 
 1.13.0 : ✨ Synchroniser automatiquement les paroles. L'appli écoute quand ça chante : les paroles pas synchronisées sont placées ligne par ligne, et les paroles décalées sont recalées. Sans internet, avec Annuler.

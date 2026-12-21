@@ -1,11 +1,11 @@
 {
- "version": "1.13.0",
- "apk": "Musicat-1.13.0.apk",
- "size": 23639804,
- "sha256": "b1a2bcc5c5c11750e22851b5ad573fc234e988e2e50975ecccbf3caed5f08bcc",
- "notes": "1.13.0 : ✨ Synchroniser automatiquement les paroles. L'appli écoute quand ça chante : les paroles pas synchronisées sont placées ligne par ligne, et les paroles décalées sont recalées. Sans internet, avec Annuler.",
+ "version": "1.14.0",
+ "apk": "Musicat-1.14.0.apk",
+ "size": 25345289,
+ "sha256": "d44a293788b887eea2a30236b907e9085789239cc0b771805377f0fd02347c79",
+ "notes": "Nouveau : l'IA écrit les paroles toute seule (sur le téléphone, synchronisées). Bouton « Écrire les paroles avec l'IA » quand un titre n'a pas de paroles, ou ⋮ sur l'écran des paroles.",
  "previous": {
-  "version": "1.12.1",
-  "apk": "Musicat-1.12.1.apk"
+  "version": "1.13.0",
+  "apk": "Musicat-1.13.0.apk"
  }
 }
