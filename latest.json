@@ -1,11 +1,11 @@
 {
- "version": "1.8.1",
- "apk": "Musicat-1.8.1.apk",
- "size": 23588076,
- "sha256": "50eb6044babd6eaf40ae138f57452c0f969b89875a718e05a2e76934a5179573",
- "notes": "Téléchargement par lien retiré ; durée totale des playlists ; correctifs d'affichage (playlist vide, ligne Créer une playlist)",
+ "version": "1.9.0",
+ "apk": "Musicat-1.9.0.apk",
+ "size": 23604884,
+ "sha256": "2c381a7155aa930c5ffe806f9b2449ef6e4b4ad6f7c204beef69a3cfe296a0e7",
+ "notes": "Duel plus personnalisable : plusieurs mini-jeux mélangés, nombre de manches réglable, et extraits piochés dans les deux bibliothèques",
  "previous": {
-  "version": "1.8.0",
-  "apk": "Musicat-1.8.0.apk"
+  "version": "1.8.1",
+  "apk": "Musicat-1.8.1.apk"
  }
 }
