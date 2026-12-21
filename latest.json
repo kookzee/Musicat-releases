@@ -1,11 +1,11 @@
 {
- "version": "1.18.1",
- "apk": "Musicat-1.18.1.apk",
- "size": 25382621,
- "sha256": "d0bef6064165ad0fec081740562864a610d8376dacb52fc48e4bba33a4d87555",
- "notes": "Top artistes, classement, favoris, liste des artistes et recherche : la vraie photo de l'artiste (comme sur sa fiche) au lieu d'une pochette.",
+ "version": "1.19.0",
+ "apk": "Musicat-1.19.0.apk",
+ "size": 25383157,
+ "sha256": "98b8b47cab2a4070e901342e58762c98148292be18125c3e78684f92a7871307",
+ "notes": "Mode enfant : toutes les chansons, un ou plusieurs artistes, ou une playlist ; Mode Détente autorisable. Vraies photos d'artistes dans les tops et listes.",
  "previous": {
-  "version": "1.18.0",
-  "apk": "Musicat-1.18.0.apk"
+  "version": "1.18.1",
+  "apk": "Musicat-1.18.1.apk"
  }
 }

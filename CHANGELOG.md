@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.19.0
+
+Mode enfant : toutes les chansons, un ou plusieurs artistes, ou une playlist ; Mode Détente autorisable. Vraies photos d'artistes dans les tops et listes.
+
 ## 1.18.1
 
 Top artistes, classement, favoris, liste des artistes et recherche : la vraie photo de l'artiste (comme sur sa fiche) au lieu d'une pochette.
