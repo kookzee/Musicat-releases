@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.10.1
+
+Confort & finitions : une icône par badge, podium de fin de duel, indicateur de recherche Wi-Fi plus doux
+
 ## 1.10.0
 
 Duel en Wi-Fi : nombre de joueurs réglable (2 à 6) avec tableau des scores en direct
