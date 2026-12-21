@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.15.0
+
+IA des paroles bien plus précise (qualité « Précise », voix mise en avant, lignes mieux découpées). Nouveau dans Paramètres → Paroles : « Chercher toutes les paroles » et « Synchroniser toutes les paroles », avec le temps estimé.
+
 ## 1.14.0
 
 Nouveau : l'IA écrit les paroles toute seule (sur le téléphone, synchronisées). Bouton « Écrire les paroles avec l'IA » quand un titre n'a pas de paroles, ou ⋮ sur l'écran des paroles.

@@ -1,11 +1,11 @@
 {
- "version": "1.14.0",
- "apk": "Musicat-1.14.0.apk",
- "size": 25345289,
- "sha256": "d44a293788b887eea2a30236b907e9085789239cc0b771805377f0fd02347c79",
- "notes": "Nouveau : l'IA écrit les paroles toute seule (sur le téléphone, synchronisées). Bouton « Écrire les paroles avec l'IA » quand un titre n'a pas de paroles, ou ⋮ sur l'écran des paroles.",
+ "version": "1.15.0",
+ "apk": "Musicat-1.15.0.apk",
+ "size": 25363621,
+ "sha256": "d311bc4288f747253bdd73a1ab73cd0735c4f3ed50b64fd13f6909568da08704",
+ "notes": "IA des paroles bien plus précise (qualité « Précise », voix mise en avant, lignes mieux découpées). Nouveau dans Paramètres → Paroles : « Chercher toutes les paroles » et « Synchroniser toutes les paroles », avec le temps estimé.",
  "previous": {
-  "version": "1.13.0",
-  "apk": "Musicat-1.13.0.apk"
+  "version": "1.14.0",
+  "apk": "Musicat-1.14.0.apk"
  }
 }
