@@ -1,11 +1,11 @@
 {
- "version": "1.20.0",
- "apk": "Musicat-1.20.0.apk",
- "size": 25399765,
- "sha256": "cfd49441f804c24a4fef894e23079d02e935f741f4df8925b7a53d34e9a9cdf4",
- "notes": "Nouveaux visuels Détente : Nébuleuse (remplace Sable) et Vortex ; fond de Pochette qui coule comme de la peinture. Correction : la bibliothèque ne transparaît plus pendant le passage lecteur ↔ paroles.",
+ "version": "1.21.0",
+ "apk": "Musicat-1.21.0.apk",
+ "size": 25400441,
+ "sha256": "6764eeeb1279b75a13392b17911d4a0b0e81e972e2e3a522dbd85e506a011783",
+ "notes": "Néon, Mandala et Vagues refaits (rétro, kaléidoscope, mer sous la lune). Nouveau réglage Détail du Mode Détente (Léger / Normal / Max) proposé au premier lancement ; passe en Léger tout seul si le téléphone chauffe.",
  "previous": {
-  "version": "1.19.0",
-  "apk": "Musicat-1.19.0.apk"
+  "version": "1.20.0",
+  "apk": "Musicat-1.20.0.apk"
  }
 }

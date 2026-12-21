@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.21.0
+
+Néon, Mandala et Vagues refaits (rétro, kaléidoscope, mer sous la lune). Nouveau réglage Détail du Mode Détente (Léger / Normal / Max) proposé au premier lancement ; passe en Léger tout seul si le téléphone chauffe.
+
 ## 1.20.0
 
 Nouveaux visuels Détente : Nébuleuse (remplace Sable) et Vortex ; fond de Pochette qui coule comme de la peinture. Correction : la bibliothèque ne transparaît plus pendant le passage lecteur ↔ paroles.
