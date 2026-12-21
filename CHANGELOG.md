@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.20.0
+
+Nouveaux visuels Détente : Nébuleuse (remplace Sable) et Vortex ; fond de Pochette qui coule comme de la peinture. Correction : la bibliothèque ne transparaît plus pendant le passage lecteur ↔ paroles.
+
 ## 1.19.0
 
 Mode enfant : toutes les chansons, un ou plusieurs artistes, ou une playlist ; Mode Détente autorisable. Vraies photos d'artistes dans les tops et listes.

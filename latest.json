@@ -1,11 +1,11 @@
 {
- "version": "1.19.0",
- "apk": "Musicat-1.19.0.apk",
- "size": 25383157,
- "sha256": "98b8b47cab2a4070e901342e58762c98148292be18125c3e78684f92a7871307",
- "notes": "Mode enfant : toutes les chansons, un ou plusieurs artistes, ou une playlist ; Mode Détente autorisable. Vraies photos d'artistes dans les tops et listes.",
+ "version": "1.20.0",
+ "apk": "Musicat-1.20.0.apk",
+ "size": 25399765,
+ "sha256": "cfd49441f804c24a4fef894e23079d02e935f741f4df8925b7a53d34e9a9cdf4",
+ "notes": "Nouveaux visuels Détente : Nébuleuse (remplace Sable) et Vortex ; fond de Pochette qui coule comme de la peinture. Correction : la bibliothèque ne transparaît plus pendant le passage lecteur ↔ paroles.",
  "previous": {
-  "version": "1.18.1",
-  "apk": "Musicat-1.18.1.apk"
+  "version": "1.19.0",
+  "apk": "Musicat-1.19.0.apk"
  }
 }
