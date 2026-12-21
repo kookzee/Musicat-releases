@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.13.0
+
+1.13.0 : ✨ Synchroniser automatiquement les paroles. L'appli écoute quand ça chante : les paroles pas synchronisées sont placées ligne par ligne, et les paroles décalées sont recalées. Sans internet, avec Annuler.
+
 ## 1.12.1
 
 1.12.1 : retour au chat seul (plus de choix d'animal). On garde le logo du chat dans l'en-tête, le mode anti-flash et les effets de paroles (étoiles, cœurs, confettis, notes, étincelles), qui s'enchaînent sans délai quand un mot est répété.

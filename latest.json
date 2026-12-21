@@ -1,11 +1,11 @@
 {
- "version": "1.12.1",
- "apk": "Musicat-1.12.1.apk",
- "size": 23622892,
- "sha256": "f2fe7cdaa5d69118a92175ff12a0efa9ba821bee0437ce4c2ce239426613b0fe",
- "notes": "1.12.1 : retour au chat seul (plus de choix d'animal). On garde le logo du chat dans l'en-tête, le mode anti-flash et les effets de paroles (étoiles, cœurs, confettis, notes, étincelles), qui s'enchaînent sans délai quand un mot est répété.",
+ "version": "1.13.0",
+ "apk": "Musicat-1.13.0.apk",
+ "size": 23639804,
+ "sha256": "b1a2bcc5c5c11750e22851b5ad573fc234e988e2e50975ecccbf3caed5f08bcc",
+ "notes": "1.13.0 : ✨ Synchroniser automatiquement les paroles. L'appli écoute quand ça chante : les paroles pas synchronisées sont placées ligne par ligne, et les paroles décalées sont recalées. Sans internet, avec Annuler.",
  "previous": {
-  "version": "1.12.0",
-  "apk": "Musicat-1.12.0.apk"
+  "version": "1.12.1",
+  "apk": "Musicat-1.12.1.apk"
  }
 }

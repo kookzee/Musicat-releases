@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 1.12.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.12.1.apk)
+### ⬇️ [Télécharger Musicat 1.13.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.13.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 1.12.1
-1.12.1 : retour au chat seul (plus de choix d'animal). On garde le logo du chat dans l'en-tête, le mode anti-flash et les effets de paroles (étoiles, cœurs, confettis, notes, étincelles), qui s'enchaînent sans délai quand un mot est répété.
+## Nouveautés de la 1.13.0
+1.13.0 : ✨ Synchroniser automatiquement les paroles. L'appli écoute quand ça chante : les paroles pas synchronisées sont placées ligne par ligne, et les paroles décalées sont recalées. Sans internet, avec Annuler.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 1.12.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.12.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 1.12.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.12.1.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
