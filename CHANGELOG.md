@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.23.2
+
+1.23.2 : nouveau style des jeux en rythme (aplats, contours, rayures de danger, compte à rebours 3-2-1, chat dessiné)
+
 ## 1.23.1
 
 1.23.1 : Grille rythmique plus facile (rayons annoncés 3 temps à l'avance, jamais plus de 2) et entièrement redessinée ; Tunnel de lumière avec de vraies pièces dorées et des barrières d'énergie qui préviennent
