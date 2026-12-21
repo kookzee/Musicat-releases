@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.10.0
+
+Duel en Wi-Fi : nombre de joueurs réglable (2 à 6) avec tableau des scores en direct
+
 ## 1.9.0
 
 Duel plus personnalisable : plusieurs mini-jeux mélangés, nombre de manches réglable, et extraits piochés dans les deux bibliothèques

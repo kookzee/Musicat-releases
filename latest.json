@@ -1,11 +1,11 @@
 {
- "version": "1.9.0",
- "apk": "Musicat-1.9.0.apk",
- "size": 23604884,
- "sha256": "2c381a7155aa930c5ffe806f9b2449ef6e4b4ad6f7c204beef69a3cfe296a0e7",
- "notes": "Duel plus personnalisable : plusieurs mini-jeux mélangés, nombre de manches réglable, et extraits piochés dans les deux bibliothèques",
+ "version": "1.10.0",
+ "apk": "Musicat-1.10.0.apk",
+ "size": 23605224,
+ "sha256": "5b0ee174c973e2078b35557e244508b2d1c2f186b8c702f195f52d300b798a28",
+ "notes": "Duel en Wi-Fi : nombre de joueurs réglable (2 à 6) avec tableau des scores en direct",
  "previous": {
-  "version": "1.8.1",
-  "apk": "Musicat-1.8.1.apk"
+  "version": "1.9.0",
+  "apk": "Musicat-1.9.0.apk"
  }
 }
