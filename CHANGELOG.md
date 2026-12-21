@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.22.0
+
+Mode Détente interactif : vraie mer (ronds dans l'eau, sillage, lune au doigt), Mandala qui change de forme sous le doigt (tap = symétrie), Galaxie refaite (trou noir au doigt, tap = supernova), Néon qu'on dirige, ondes au tap partout. Nébuleuse plus douce au toucher. Aurore : nouveau ciel et montagnes.
+
 ## 1.21.0
 
 Néon, Mandala et Vagues refaits (rétro, kaléidoscope, mer sous la lune). Nouveau réglage Détail du Mode Détente (Léger / Normal / Max) proposé au premier lancement ; passe en Léger tout seul si le téléphone chauffe.

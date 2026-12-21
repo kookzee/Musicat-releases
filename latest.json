@@ -1,11 +1,11 @@
 {
- "version": "1.21.0",
- "apk": "Musicat-1.21.0.apk",
- "size": 25400441,
- "sha256": "6764eeeb1279b75a13392b17911d4a0b0e81e972e2e3a522dbd85e506a011783",
- "notes": "Néon, Mandala et Vagues refaits (rétro, kaléidoscope, mer sous la lune). Nouveau réglage Détail du Mode Détente (Léger / Normal / Max) proposé au premier lancement ; passe en Léger tout seul si le téléphone chauffe.",
+ "version": "1.22.0",
+ "apk": "Musicat-1.22.0.apk",
+ "size": 25417103,
+ "sha256": "df38ca68b08c96c4555fe0f57af11e1123b078653247de3348276a47c06d7558",
+ "notes": "Mode Détente interactif : vraie mer (ronds dans l'eau, sillage, lune au doigt), Mandala qui change de forme sous le doigt (tap = symétrie), Galaxie refaite (trou noir au doigt, tap = supernova), Néon qu'on dirige, ondes au tap partout. Nébuleuse plus douce au toucher. Aurore : nouveau ciel et montagnes.",
  "previous": {
-  "version": "1.20.0",
-  "apk": "Musicat-1.20.0.apk"
+  "version": "1.21.0",
+  "apk": "Musicat-1.21.0.apk"
  }
 }
