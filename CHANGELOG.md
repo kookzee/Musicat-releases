@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.23.1
+
+1.23.1 : Grille rythmique plus facile (rayons annoncés 3 temps à l'avance, jamais plus de 2) et entièrement redessinée ; Tunnel de lumière avec de vraies pièces dorées et des barrières d'énergie qui préviennent
+
 ## 1.23.0
 
 1.23.0 : Vagues au refrain et au drop (gros rouleaux, phare, nuages, plancton lumineux), effets de paroles retravaillés (rayons de lumière, pause noir et blanc, flash photo), deux jeux en rythme dans le Mode Détente (Tunnel de lumière, Grille rythmique)

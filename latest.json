@@ -1,11 +1,11 @@
 {
- "version": "1.23.0",
- "apk": "Musicat-1.23.0.apk",
- "size": 25450803,
- "sha256": "6eb56544adc7d13483b6dc430b3edb97e341efe8b81e03865c1c37fafd7af503",
- "notes": "1.23.0 : Vagues au refrain et au drop (gros rouleaux, phare, nuages, plancton lumineux), effets de paroles retravaillés (rayons de lumière, pause noir et blanc, flash photo), deux jeux en rythme dans le Mode Détente (Tunnel de lumière, Grille rythmique)",
+ "version": "1.23.1",
+ "apk": "Musicat-1.23.1.apk",
+ "size": 25467367,
+ "sha256": "080963189fb8894bcb4d2bf5799da5cbde927d2e13711173436c065051a7a208",
+ "notes": "1.23.1 : Grille rythmique plus facile (rayons annoncés 3 temps à l'avance, jamais plus de 2) et entièrement redessinée ; Tunnel de lumière avec de vraies pièces dorées et des barrières d'énergie qui préviennent",
  "previous": {
-  "version": "1.22.0",
-  "apk": "Musicat-1.22.0.apk"
+  "version": "1.23.0",
+  "apk": "Musicat-1.23.0.apk"
  }
 }

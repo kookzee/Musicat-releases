@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 1.23.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.23.0.apk)
+### ⬇️ [Télécharger Musicat 1.23.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.23.1.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 1.23.0
-1.23.0 : Vagues au refrain et au drop (gros rouleaux, phare, nuages, plancton lumineux), effets de paroles retravaillés (rayons de lumière, pause noir et blanc, flash photo), deux jeux en rythme dans le Mode Détente (Tunnel de lumière, Grille rythmique)
+## Nouveautés de la 1.23.1
+1.23.1 : Grille rythmique plus facile (rayons annoncés 3 temps à l'avance, jamais plus de 2) et entièrement redessinée ; Tunnel de lumière avec de vraies pièces dorées et des barrières d'énergie qui préviennent
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 1.22.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.22.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 1.23.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.23.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
