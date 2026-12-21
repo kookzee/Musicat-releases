@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.16.0
+
+IA des paroles : 3 qualités (Rapide, Précise, Ultra précise), écoute seulement les passages chantés (plus rapide, moins de mots inventés), lignes douteuses retirées, rappel « pas juste à 100 % ». Accueil : les choix ne sortent plus de l'écran.
+
 ## 1.15.0
 
 IA des paroles bien plus précise (qualité « Précise », voix mise en avant, lignes mieux découpées). Nouveau dans Paramètres → Paroles : « Chercher toutes les paroles » et « Synchroniser toutes les paroles », avec le temps estimé.

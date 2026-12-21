@@ -1,11 +1,11 @@
 {
- "version": "1.15.0",
- "apk": "Musicat-1.15.0.apk",
- "size": 25363621,
- "sha256": "d311bc4288f747253bdd73a1ab73cd0735c4f3ed50b64fd13f6909568da08704",
- "notes": "IA des paroles bien plus précise (qualité « Précise », voix mise en avant, lignes mieux découpées). Nouveau dans Paramètres → Paroles : « Chercher toutes les paroles » et « Synchroniser toutes les paroles », avec le temps estimé.",
+ "version": "1.16.0",
+ "apk": "Musicat-1.16.0.apk",
+ "size": 25364397,
+ "sha256": "1c5749aba2d93d3a33d4bf29fb1479ab02dda09b3ad0f1ee4e40db0424ce1261",
+ "notes": "IA des paroles : 3 qualités (Rapide, Précise, Ultra précise), écoute seulement les passages chantés (plus rapide, moins de mots inventés), lignes douteuses retirées, rappel « pas juste à 100 % ». Accueil : les choix ne sortent plus de l'écran.",
  "previous": {
-  "version": "1.14.0",
-  "apk": "Musicat-1.14.0.apk"
+  "version": "1.15.0",
+  "apk": "Musicat-1.15.0.apk"
  }
 }
