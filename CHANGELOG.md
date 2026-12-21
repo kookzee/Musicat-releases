@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.18.1
+
+Top artistes, classement, favoris, liste des artistes et recherche : la vraie photo de l'artiste (comme sur sa fiche) au lieu d'une pochette.
+
 ## 1.18.0
 
 Duel et « Écouter ensemble » à distance (4G, chacun chez soi) avec un code de 6 lettres. Mode Détente : le nom du visuel ne passe plus par-dessus le titre. Réglage « Mon serveur » retiré.

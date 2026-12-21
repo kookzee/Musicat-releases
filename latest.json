@@ -1,11 +1,11 @@
 {
- "version": "1.18.0",
- "apk": "Musicat-1.18.0.apk",
- "size": 25382529,
- "sha256": "78ebd7f7f4c4096710d8755d2e565b8b874178a7fd26905790b878dd0ee8ea7d",
- "notes": "Duel et « Écouter ensemble » à distance (4G, chacun chez soi) avec un code de 6 lettres. Mode Détente : le nom du visuel ne passe plus par-dessus le titre. Réglage « Mon serveur » retiré.",
+ "version": "1.18.1",
+ "apk": "Musicat-1.18.1.apk",
+ "size": 25382621,
+ "sha256": "d0bef6064165ad0fec081740562864a610d8376dacb52fc48e4bba33a4d87555",
+ "notes": "Top artistes, classement, favoris, liste des artistes et recherche : la vraie photo de l'artiste (comme sur sa fiche) au lieu d'une pochette.",
  "previous": {
-  "version": "1.17.0",
-  "apk": "Musicat-1.17.0.apk"
+  "version": "1.18.0",
+  "apk": "Musicat-1.18.0.apk"
  }
 }
