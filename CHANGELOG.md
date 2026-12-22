@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.27.0
+
+Story vidéo 100 % personnalisable : story, carré ou paysage ; éléments à afficher, masquer, déplacer et agrandir ; 5 visualiseurs ; force des effets. « Brille » et « light » font scintiller tout l'écran. Bulle flottante : elle ne saute plus sur le côté.
+
 ## 1.26.0
 
 Stories ULTRA : tes visuels 3D en vidéo, calés sur le son, avec les paroles qui s'allument mot à mot. Nouveaux effets quand la chanson dit fire, boom, light, love… (flammes, onde de choc, éclipse), sans texte à l'écran. Carte image sur fond 3D.
