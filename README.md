@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.1.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.1.0.apk)
+### ⬇️ [Télécharger Musicat 2.1.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.1.1.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.1.0
-Mode Ultra bien plus beau : des décors exclusifs dans chaque visuel et un objectif de cinéma. Deux visuels réservés à l'Ultra : Virée (conduis librement une voiture dans une ville sans fin) et Odyssée (une baleine d'étoiles). Mandala entièrement refait en lotus de verre et d'or. Mode Normal allégé et surveillé pour ne pas chauffer.
+## Nouveautés de la 2.1.1
+Virée : glisse vers le haut pour aller plus vite (jusqu'à 230 km/h environ), vers le bas pour ralentir ou t'arrêter. La vitesse reste réglée quand tu lâches, avec un compteur et des traits de vitesse.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Mode Ultra bien plus beau : des décors exclusifs dans chaque visuel et un objec
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.0.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.0.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.1.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.1.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

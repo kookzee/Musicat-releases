@@ -1,11 +1,11 @@
 {
- "version": "2.1.0",
- "apk": "Musicat-2.1.0.apk",
- "size": 25822135,
- "sha256": "77f0dccca31a48cb4f166c13c4475788c5008c3918163d8b8bd3793522c21bc9",
- "notes": "Mode Ultra bien plus beau : des décors exclusifs dans chaque visuel et un objectif de cinéma. Deux visuels réservés à l'Ultra : Virée (conduis librement une voiture dans une ville sans fin) et Odyssée (une baleine d'étoiles). Mandala entièrement refait en lotus de verre et d'or. Mode Normal allégé et surveillé pour ne pas chauffer.",
+ "version": "2.1.1",
+ "apk": "Musicat-2.1.1.apk",
+ "size": 25822319,
+ "sha256": "a88039cd5d69a6a7d38d396e3886ada7a504f619e48e9a23960d3d78b2676ac9",
+ "notes": "Virée : glisse vers le haut pour aller plus vite (jusqu'à 230 km/h environ), vers le bas pour ralentir ou t'arrêter. La vitesse reste réglée quand tu lâches, avec un compteur et des traits de vitesse.",
  "previous": {
-  "version": "2.0.0",
-  "apk": "Musicat-2.0.0.apk"
+  "version": "2.1.0",
+  "apk": "Musicat-2.1.0.apk"
  }
 }

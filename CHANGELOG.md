@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.1.1
+
+Virée : glisse vers le haut pour aller plus vite (jusqu'à 230 km/h environ), vers le bas pour ralentir ou t'arrêter. La vitesse reste réglée quand tu lâches, avec un compteur et des traits de vitesse.
+
 ## 2.1.0
 
 Mode Ultra bien plus beau : des décors exclusifs dans chaque visuel et un objectif de cinéma. Deux visuels réservés à l'Ultra : Virée (conduis librement une voiture dans une ville sans fin) et Odyssée (une baleine d'étoiles). Mandala entièrement refait en lotus de verre et d'or. Mode Normal allégé et surveillé pour ne pas chauffer.
