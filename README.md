@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 1.28.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.28.0.apk)
+### ⬇️ [Télécharger Musicat 2.0.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.0.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 1.28.0
-Story vidéo : le bouton 🎲 compose un style au hasard (scène, couleurs, mise en page, visualiseur, effets), avec retour au style d'avant.
+## Nouveautés de la 2.0.0
+Grosse refonte. Mode Détente : les 11 visuels en vraies scènes 3D dès le niveau Normal. Menus ⋮ tout neufs, expliqués ligne par ligne. Onglet Mini-jeux redessiné, avec les jeux en rythme. Prise en main d'une minute pour apprendre les gestes.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Story vidéo : le bouton 🎲 compose un style au hasard (scène, couleurs, mise
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 1.27.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.27.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 1.28.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.28.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.0.0
+
+Grosse refonte. Mode Détente : les 11 visuels en vraies scènes 3D dès le niveau Normal. Menus ⋮ tout neufs, expliqués ligne par ligne. Onglet Mini-jeux redessiné, avec les jeux en rythme. Prise en main d'une minute pour apprendre les gestes.
+
 ## 1.28.0
 
 Story vidéo : le bouton 🎲 compose un style au hasard (scène, couleurs, mise en page, visualiseur, effets), avec retour au style d'avant.
