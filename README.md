@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 1.24.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.24.0.apk)
+### ⬇️ [Télécharger Musicat 1.25.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.25.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,12 +17,13 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 1.24.0
-Nouveau : le mode « Ultra méga giga beau de la mort qui tue » pour le Mode Détente (Android 13+) !
-- 7 visuels refaits en scènes 3D : trou noir, mer en relief sous la lune, nébuleuse en volume, mandala en dentelle de lumière, route néon, vortex et aurore.
-- Un halo de lumière sur Particules, Liquide, Hyperespace et Pochette.
-- La finesse s'ajuste toute seule à ton téléphone, et s'allège s'il chauffe.
-- Bouton 🔥 Ultra directement dans le Mode Détente.
+## Nouveautés de la 1.25.0
+Le mode « Ultra méga giga beau de la mort qui tue » couvre maintenant les 11 visuels !
+- Liquide : des gouttes de verre qui fusionnent, éclatent et suivent ton doigt.
+- Hyperespace : des planètes à anneaux qu'on frôle à toute vitesse.
+- Pochette : l'objet en 3D sur une scène mouillée, entouré d'un spectre en relief.
+- Particules : 6000 lucioles qui forment une sphère, une hélice, une galaxie, un cœur…
+- Aurore entièrement refaite : de vrais rideaux de lumière, sans scintillement.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -37,7 +38,7 @@ Nouveau : le mode « Ultra méga giga beau de la mort qui tue » pour le Mode D�
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 1.23.5](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.23.5.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 1.24.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-1.24.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

@@ -1,5 +1,14 @@
 # Musicat — toutes les nouveautés
 
+## 1.25.0
+
+Le mode « Ultra méga giga beau de la mort qui tue » couvre maintenant les 11 visuels !
+- Liquide : des gouttes de verre qui fusionnent, éclatent et suivent ton doigt.
+- Hyperespace : des planètes à anneaux qu'on frôle à toute vitesse.
+- Pochette : l'objet en 3D sur une scène mouillée, entouré d'un spectre en relief.
+- Particules : 6000 lucioles qui forment une sphère, une hélice, une galaxie, un cœur…
+- Aurore entièrement refaite : de vrais rideaux de lumière, sans scintillement.
+
 ## 1.24.0
 
 Nouveau : le mode « Ultra méga giga beau de la mort qui tue » pour le Mode Détente (Android 13+) !

@@ -1,11 +1,11 @@
 {
- "version": "1.24.0",
- "apk": "Musicat-1.24.0.apk",
- "size": 25501347,
- "sha256": "db84e733aa661825d252bbecd524ee7f8f6440886d8288e57c901563026433f1",
- "notes": "Nouveau : le mode « Ultra méga giga beau de la mort qui tue » pour le Mode Détente (Android 13+) !\n- 7 visuels refaits en scènes 3D : trou noir, mer en relief sous la lune, nébuleuse en volume, mandala en dentelle de lumière, route néon, vortex et aurore.\n- Un halo de lumière sur Particules, Liquide, Hyperespace et Pochette.\n- La finesse s'ajuste toute seule à ton téléphone, et s'allège s'il chauffe.\n- Bouton 🔥 Ultra directement dans le Mode Détente.",
+ "version": "1.25.0",
+ "apk": "Musicat-1.25.0.apk",
+ "size": 25517995,
+ "sha256": "23b07b6c301d24962e3719561113db57b745d9080f7f4dc075aded6e90197c7c",
+ "notes": "Le mode « Ultra méga giga beau de la mort qui tue » couvre maintenant les 11 visuels !\n- Liquide : des gouttes de verre qui fusionnent, éclatent et suivent ton doigt.\n- Hyperespace : des planètes à anneaux qu'on frôle à toute vitesse.\n- Pochette : l'objet en 3D sur une scène mouillée, entouré d'un spectre en relief.\n- Particules : 6000 lucioles qui forment une sphère, une hélice, une galaxie, un cœur…\n- Aurore entièrement refaite : de vrais rideaux de lumière, sans scintillement.",
  "previous": {
-  "version": "1.23.5",
-  "apk": "Musicat-1.23.5.apk"
+  "version": "1.24.0",
+  "apk": "Musicat-1.24.0.apk"
  }
 }
