@@ -1,11 +1,11 @@
 {
- "version": "1.23.4",
- "apk": "Musicat-1.23.4.apk",
- "size": 25467563,
- "sha256": "cd42ac4e640b4ec802e8d05258ab41fca6149a74cb539187463510a09741b3a1",
- "notes": "1.23.4 : Tunnel de lumière sans les tirets ni les cassures dans le fond, et une surprise cachée sur le chat en haut de l'accueil",
+ "version": "1.23.5",
+ "apk": "Musicat-1.23.5.apk",
+ "size": 25484263,
+ "sha256": "8f1bdaed273976a054929ba691945987a1935b8e65d396574adcd5294e1ff020",
+ "notes": "Paroles décalées corrigées : l'appli prend les paroles de la bonne version du morceau, et recale toute seule sur la voix celles d'une autre version. Le réglage de décalage marche partout (widget, écran de chevet, quiz, story), repart de 0 quand les paroles changent, et « ✨ Auto » n'efface plus un réglage fait à la main.",
  "previous": {
-  "version": "1.23.3",
-  "apk": "Musicat-1.23.3.apk"
+  "version": "1.23.4",
+  "apk": "Musicat-1.23.4.apk"
  }
 }

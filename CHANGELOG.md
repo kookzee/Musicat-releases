@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.23.5
+
+Paroles décalées corrigées : l'appli prend les paroles de la bonne version du morceau, et recale toute seule sur la voix celles d'une autre version. Le réglage de décalage marche partout (widget, écran de chevet, quiz, story), repart de 0 quand les paroles changent, et « ✨ Auto » n'efface plus un réglage fait à la main.
+
 ## 1.23.4
 
 1.23.4 : Tunnel de lumière sans les tirets ni les cassures dans le fond, et une surprise cachée sur le chat en haut de l'accueil
