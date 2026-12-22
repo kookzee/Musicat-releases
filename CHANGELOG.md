@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.2.0
+
+Virée : grands terrains de cascades avec rampes géantes et loopings, petites rampes dans les rues, et un garage avec une sportive, une moto, un quad, un monster truck et une Citroën Visa. Une surprise très rare à dénicher en ville.
+
 ## 2.1.1
 
 Virée : glisse vers le haut pour aller plus vite (jusqu'à 230 km/h environ), vers le bas pour ralentir ou t'arrêter. La vitesse reste réglée quand tu lâches, avec un compteur et des traits de vitesse.

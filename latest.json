@@ -1,11 +1,11 @@
 {
- "version": "2.1.1",
- "apk": "Musicat-2.1.1.apk",
- "size": 25822319,
- "sha256": "a88039cd5d69a6a7d38d396e3886ada7a504f619e48e9a23960d3d78b2676ac9",
- "notes": "Virée : glisse vers le haut pour aller plus vite (jusqu'à 230 km/h environ), vers le bas pour ralentir ou t'arrêter. La vitesse reste réglée quand tu lâches, avec un compteur et des traits de vitesse.",
+ "version": "2.2.0",
+ "apk": "Musicat-2.2.0.apk",
+ "size": 25989565,
+ "sha256": "85c0e6c994483ad69671954d6ed71df581a256ce7bbf778abb581bf094825880",
+ "notes": "Virée : grands terrains de cascades avec rampes géantes et loopings, petites rampes dans les rues, et un garage avec une sportive, une moto, un quad, un monster truck et une Citroën Visa. Une surprise très rare à dénicher en ville.",
  "previous": {
-  "version": "2.1.0",
-  "apk": "Musicat-2.1.0.apk"
+  "version": "2.1.1",
+  "apk": "Musicat-2.1.1.apk"
  }
 }
