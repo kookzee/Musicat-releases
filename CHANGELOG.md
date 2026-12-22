@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.26.0
+
+Stories ULTRA : tes visuels 3D en vidéo, calés sur le son, avec les paroles qui s'allument mot à mot. Nouveaux effets quand la chanson dit fire, boom, light, love… (flammes, onde de choc, éclipse), sans texte à l'écran. Carte image sur fond 3D.
+
 ## 1.25.0
 
 Le mode « Ultra méga giga beau de la mort qui tue » couvre maintenant les 11 visuels !

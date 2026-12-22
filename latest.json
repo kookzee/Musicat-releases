@@ -1,11 +1,11 @@
 {
- "version": "1.25.0",
- "apk": "Musicat-1.25.0.apk",
- "size": 25517995,
- "sha256": "23b07b6c301d24962e3719561113db57b745d9080f7f4dc075aded6e90197c7c",
- "notes": "Le mode « Ultra méga giga beau de la mort qui tue » couvre maintenant les 11 visuels !\n- Liquide : des gouttes de verre qui fusionnent, éclatent et suivent ton doigt.\n- Hyperespace : des planètes à anneaux qu'on frôle à toute vitesse.\n- Pochette : l'objet en 3D sur une scène mouillée, entouré d'un spectre en relief.\n- Particules : 6000 lucioles qui forment une sphère, une hélice, une galaxie, un cœur…\n- Aurore entièrement refaite : de vrais rideaux de lumière, sans scintillement.",
+ "version": "1.26.0",
+ "apk": "Musicat-1.26.0.apk",
+ "size": 25568123,
+ "sha256": "a42ef1dab5a7a314216686babf67d28e88069716a4af48446716810b0277de54",
+ "notes": "Stories ULTRA : tes visuels 3D en vidéo, calés sur le son, avec les paroles qui s'allument mot à mot. Nouveaux effets quand la chanson dit fire, boom, light, love… (flammes, onde de choc, éclipse), sans texte à l'écran. Carte image sur fond 3D.",
  "previous": {
-  "version": "1.24.0",
-  "apk": "Musicat-1.24.0.apk"
+  "version": "1.25.0",
+  "apk": "Musicat-1.25.0.apk"
  }
 }
