@@ -1,5 +1,13 @@
 # Musicat — toutes les nouveautés
 
+## 1.24.0
+
+Nouveau : le mode « Ultra méga giga beau de la mort qui tue » pour le Mode Détente (Android 13+) !
+- 7 visuels refaits en scènes 3D : trou noir, mer en relief sous la lune, nébuleuse en volume, mandala en dentelle de lumière, route néon, vortex et aurore.
+- Un halo de lumière sur Particules, Liquide, Hyperespace et Pochette.
+- La finesse s'ajuste toute seule à ton téléphone, et s'allège s'il chauffe.
+- Bouton 🔥 Ultra directement dans le Mode Détente.
+
 ## 1.23.5
 
 Paroles décalées corrigées : l'appli prend les paroles de la bonne version du morceau, et recale toute seule sur la voix celles d'une autre version. Le réglage de décalage marche partout (widget, écran de chevet, quiz, story), repart de 0 quand les paroles changent, et « ✨ Auto » n'efface plus un réglage fait à la main.

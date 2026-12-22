@@ -1,11 +1,11 @@
 {
- "version": "1.23.5",
- "apk": "Musicat-1.23.5.apk",
- "size": 25484263,
- "sha256": "8f1bdaed273976a054929ba691945987a1935b8e65d396574adcd5294e1ff020",
- "notes": "Paroles décalées corrigées : l'appli prend les paroles de la bonne version du morceau, et recale toute seule sur la voix celles d'une autre version. Le réglage de décalage marche partout (widget, écran de chevet, quiz, story), repart de 0 quand les paroles changent, et « ✨ Auto » n'efface plus un réglage fait à la main.",
+ "version": "1.24.0",
+ "apk": "Musicat-1.24.0.apk",
+ "size": 25501347,
+ "sha256": "db84e733aa661825d252bbecd524ee7f8f6440886d8288e57c901563026433f1",
+ "notes": "Nouveau : le mode « Ultra méga giga beau de la mort qui tue » pour le Mode Détente (Android 13+) !\n- 7 visuels refaits en scènes 3D : trou noir, mer en relief sous la lune, nébuleuse en volume, mandala en dentelle de lumière, route néon, vortex et aurore.\n- Un halo de lumière sur Particules, Liquide, Hyperespace et Pochette.\n- La finesse s'ajuste toute seule à ton téléphone, et s'allège s'il chauffe.\n- Bouton 🔥 Ultra directement dans le Mode Détente.",
  "previous": {
-  "version": "1.23.4",
-  "apk": "Musicat-1.23.4.apk"
+  "version": "1.23.5",
+  "apk": "Musicat-1.23.5.apk"
  }
 }
