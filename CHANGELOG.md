@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.1.0
+
+Mode Ultra bien plus beau : des décors exclusifs dans chaque visuel et un objectif de cinéma. Deux visuels réservés à l'Ultra : Virée (conduis librement une voiture dans une ville sans fin) et Odyssée (une baleine d'étoiles). Mandala entièrement refait en lotus de verre et d'or. Mode Normal allégé et surveillé pour ne pas chauffer.
+
 ## 2.0.0
 
 Grosse refonte. Mode Détente : les 11 visuels en vraies scènes 3D dès le niveau Normal. Menus ⋮ tout neufs, expliqués ligne par ligne. Onglet Mini-jeux redessiné, avec les jeux en rythme. Prise en main d'une minute pour apprendre les gestes.

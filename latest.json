@@ -1,11 +1,11 @@
 {
- "version": "2.0.0",
- "apk": "Musicat-2.0.0.apk",
- "size": 25636927,
- "sha256": "75ad26e49d9025717382f2ad80d5b07a535c13af59bd7d14208ece8f89a58561",
- "notes": "Grosse refonte. Mode Détente : les 11 visuels en vraies scènes 3D dès le niveau Normal. Menus ⋮ tout neufs, expliqués ligne par ligne. Onglet Mini-jeux redessiné, avec les jeux en rythme. Prise en main d'une minute pour apprendre les gestes.",
+ "version": "2.1.0",
+ "apk": "Musicat-2.1.0.apk",
+ "size": 25822135,
+ "sha256": "77f0dccca31a48cb4f166c13c4475788c5008c3918163d8b8bd3793522c21bc9",
+ "notes": "Mode Ultra bien plus beau : des décors exclusifs dans chaque visuel et un objectif de cinéma. Deux visuels réservés à l'Ultra : Virée (conduis librement une voiture dans une ville sans fin) et Odyssée (une baleine d'étoiles). Mandala entièrement refait en lotus de verre et d'or. Mode Normal allégé et surveillé pour ne pas chauffer.",
  "previous": {
-  "version": "1.28.0",
-  "apk": "Musicat-1.28.0.apk"
+  "version": "2.0.0",
+  "apk": "Musicat-2.0.0.apk"
  }
 }
