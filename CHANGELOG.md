@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 1.28.0
+
+Story vidéo : le bouton 🎲 compose un style au hasard (scène, couleurs, mise en page, visualiseur, effets), avec retour au style d'avant.
+
 ## 1.27.0
 
 Story vidéo 100 % personnalisable : story, carré ou paysage ; éléments à afficher, masquer, déplacer et agrandir ; 5 visualiseurs ; force des effets. « Brille » et « light » font scintiller tout l'écran. Bulle flottante : elle ne saute plus sur le côté.

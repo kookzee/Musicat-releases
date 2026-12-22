@@ -1,11 +1,11 @@
 {
- "version": "1.27.0",
- "apk": "Musicat-1.27.0.apk",
- "size": 25585139,
- "sha256": "b731d055b8e690b83efd8f22695b011f3fec33e2447633375a6eb5d0d8241bb1",
- "notes": "Story vidéo 100 % personnalisable : story, carré ou paysage ; éléments à afficher, masquer, déplacer et agrandir ; 5 visualiseurs ; force des effets. « Brille » et « light » font scintiller tout l'écran. Bulle flottante : elle ne saute plus sur le côté.",
+ "version": "1.28.0",
+ "apk": "Musicat-1.28.0.apk",
+ "size": 25585363,
+ "sha256": "0d704a6e43a72add9f2aae9f68fadc9005b17cda20845a8a37787affe94720e4",
+ "notes": "Story vidéo : le bouton 🎲 compose un style au hasard (scène, couleurs, mise en page, visualiseur, effets), avec retour au style d'avant.",
  "previous": {
-  "version": "1.26.0",
-  "apk": "Musicat-1.26.0.apk"
+  "version": "1.27.0",
+  "apk": "Musicat-1.27.0.apk"
  }
 }
