@@ -1,11 +1,11 @@
 {
- "version": "2.2.0",
- "apk": "Musicat-2.2.0.apk",
- "size": 25989565,
- "sha256": "85c0e6c994483ad69671954d6ed71df581a256ce7bbf778abb581bf094825880",
- "notes": "Virée : grands terrains de cascades avec rampes géantes et loopings, petites rampes dans les rues, et un garage avec une sportive, une moto, un quad, un monster truck et une Citroën Visa. Une surprise très rare à dénicher en ville.",
+ "version": "2.3.0",
+ "apk": "Musicat-2.3.0.apk",
+ "size": 25720331,
+ "sha256": "5bccbe4508331b75b227bd540e16c5322cd0d02bd86989555c87f4288c4ddec1",
+ "notes": "Virée : une seule route toute droite et sans fin, et une Citroën Visa survitaminée qui monte à 400 km/h. Glisse sur les côtés pour changer de voie. Le bouton j'aime devient un petit chat. Icônes aléatoire et répéter plus rondes, et plus de mots coupés dans le lecteur en grand texte.",
  "previous": {
-  "version": "2.1.1",
-  "apk": "Musicat-2.1.1.apk"
+  "version": "2.2.0",
+  "apk": "Musicat-2.2.0.apk"
  }
 }

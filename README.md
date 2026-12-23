@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.2.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.2.0.apk)
+### ⬇️ [Télécharger Musicat 2.3.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.3.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.2.0
-Virée : grands terrains de cascades avec rampes géantes et loopings, petites rampes dans les rues, et un garage avec une sportive, une moto, un quad, un monster truck et une Citroën Visa. Une surprise très rare à dénicher en ville.
+## Nouveautés de la 2.3.0
+Virée : une seule route toute droite et sans fin, et une Citroën Visa survitaminée qui monte à 400 km/h. Glisse sur les côtés pour changer de voie. Le bouton j'aime devient un petit chat. Icônes aléatoire et répéter plus rondes, et plus de mots coupés dans le lecteur en grand texte.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Virée : grands terrains de cascades avec rampes géantes et loopings, petites r
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.1.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.1.1.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.2.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.2.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

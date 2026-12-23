@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.3.0
+
+Virée : une seule route toute droite et sans fin, et une Citroën Visa survitaminée qui monte à 400 km/h. Glisse sur les côtés pour changer de voie. Le bouton j'aime devient un petit chat. Icônes aléatoire et répéter plus rondes, et plus de mots coupés dans le lecteur en grand texte.
+
 ## 2.2.0
 
 Virée : grands terrains de cascades avec rampes géantes et loopings, petites rampes dans les rues, et un garage avec une sportive, une moto, un quad, un monster truck et une Citroën Visa. Une surprise très rare à dénicher en ville.
