@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.4.0
+
+Paroles : nouvelle synchro précise, ton téléphone écoute les mots et cale chaque ligne dessus, même quand l'intro ou le pont est différent. L'appli n'écrit plus de paroles à ta place. La bulle flottante ne peut plus se coincer sous la barre d'état.
+
 ## 2.3.0
 
 Virée : une seule route toute droite et sans fin, et une Citroën Visa survitaminée qui monte à 400 km/h. Glisse sur les côtés pour changer de voie. Le bouton j'aime devient un petit chat. Icônes aléatoire et répéter plus rondes, et plus de mots coupés dans le lecteur en grand texte.
