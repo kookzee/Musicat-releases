@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.4.1
+
+Synchro des paroles : les gros décalages (plus de 20 secondes) sont maintenant corrigés. Si une chanson était restée décalée, relance Synchroniser automatiquement dessus.
+
 ## 2.4.0
 
 Paroles : nouvelle synchro précise, ton téléphone écoute les mots et cale chaque ligne dessus, même quand l'intro ou le pont est différent. L'appli n'écrit plus de paroles à ta place. La bulle flottante ne peut plus se coincer sous la barre d'état.

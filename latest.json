@@ -1,11 +1,11 @@
 {
- "version": "2.4.0",
- "apk": "Musicat-2.4.0.apk",
- "size": 25719451,
- "sha256": "98d20a78305add7414c34b5205af5a9a3cc0cbe6688b99192e5a79a6cc63f12e",
- "notes": "Paroles : nouvelle synchro précise, ton téléphone écoute les mots et cale chaque ligne dessus, même quand l'intro ou le pont est différent. L'appli n'écrit plus de paroles à ta place. La bulle flottante ne peut plus se coincer sous la barre d'état.",
+ "version": "2.4.1",
+ "apk": "Musicat-2.4.1.apk",
+ "size": 25719519,
+ "sha256": "ca3b8b8938cbba2d4fd7b457db2c4eb747ca103b24d36c6a83664ceb39ee6ec4",
+ "notes": "Synchro des paroles : les gros décalages (plus de 20 secondes) sont maintenant corrigés. Si une chanson était restée décalée, relance Synchroniser automatiquement dessus.",
  "previous": {
-  "version": "2.3.0",
-  "apk": "Musicat-2.3.0.apk"
+  "version": "2.4.0",
+  "apk": "Musicat-2.4.0.apk"
  }
 }
