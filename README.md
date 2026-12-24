@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.5.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.5.0.apk)
+### ⬇️ [Télécharger Musicat 2.5.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.5.1.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.5.0
-Nouvelle interface, plus calme et plus claire : menus, Paramètres, accueil et mini-jeux redessinés, avec tes pochettes en vedette. Et un mode Simple (en haut des Paramètres) qui ne montre que l'essentiel : le reste est derrière Voir plus.
+## Nouveautés de la 2.5.1
+Jeux en rythme redessinés : la Grille rythmique se joue maintenant sur la pochette de ta chanson, avec de vrais lasers. Dans le Tunnel de lumière, pièces en métal et barrières de lumière. Nouvelles vignettes dans le menu des mini-jeux.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Nouvelle interface, plus calme et plus claire : menus, Paramètres, accueil et m
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.4.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.4.1.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.5.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.5.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

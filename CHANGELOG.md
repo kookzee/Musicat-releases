@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.5.1
+
+Jeux en rythme redessinés : la Grille rythmique se joue maintenant sur la pochette de ta chanson, avec de vrais lasers. Dans le Tunnel de lumière, pièces en métal et barrières de lumière. Nouvelles vignettes dans le menu des mini-jeux.
+
 ## 2.5.0
 
 Nouvelle interface, plus calme et plus claire : menus, Paramètres, accueil et mini-jeux redessinés, avec tes pochettes en vedette. Et un mode Simple (en haut des Paramètres) qui ne montre que l'essentiel : le reste est derrière Voir plus.
