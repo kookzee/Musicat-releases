@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.5.0
+
+Nouvelle interface, plus calme et plus claire : menus, Paramètres, accueil et mini-jeux redessinés, avec tes pochettes en vedette. Et un mode Simple (en haut des Paramètres) qui ne montre que l'essentiel : le reste est derrière Voir plus.
+
 ## 2.4.1
 
 Synchro des paroles : les gros décalages (plus de 20 secondes) sont maintenant corrigés. Si une chanson était restée décalée, relance Synchroniser automatiquement dessus.
