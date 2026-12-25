@@ -1,11 +1,11 @@
 {
- "version": "2.10.0",
- "apk": "Musicat-2.10.0.apk",
- "size": 9191064,
- "sha256": "2b99294cc234885874e148a99e25bbb33736df08feb60c332c8719820afca1ed",
- "notes": "Appli trois fois plus légère : 9 Mo au lieu de 26. Le moteur de traduction des paroles se télécharge maintenant tout seul, la première fois que tu t'en sers.\n\nMoins de batterie pendant l'écoute : écran éteint, l'appli réveille beaucoup moins souvent le téléphone, et presque plus du tout quand la musique est arrêtée.",
+ "version": "2.11.0",
+ "apk": "Musicat-2.11.0.apk",
+ "size": 9207632,
+ "sha256": "e5a31fe0e46ca14f253f46733e625aca345ccb7c6e270556c52d486134c5e2b1",
+ "notes": "Story vidéo ultra plus rapide à fabriquer : les images restent dans la puce graphique du début à la fin, au lieu de faire des allers-retours. La vidéo « Ton année en musique » en profite aussi.\n\nL'écran ne s'éteint plus pendant la fabrication.",
  "previous": {
-  "version": "2.9.0",
-  "apk": "Musicat-2.9.0.apk"
+  "version": "2.10.0",
+  "apk": "Musicat-2.10.0.apk"
  }
 }

@@ -1,5 +1,11 @@
 # Musicat — toutes les nouveautés
 
+## 2.11.0
+
+Story vidéo ultra plus rapide à fabriquer : les images restent dans la puce graphique du début à la fin, au lieu de faire des allers-retours. La vidéo « Ton année en musique » en profite aussi.
+
+L'écran ne s'éteint plus pendant la fabrication.
+
 ## 2.10.0
 
 Appli trois fois plus légère : 9 Mo au lieu de 26. Le moteur de traduction des paroles se télécharge maintenant tout seul, la première fois que tu t'en sers.

@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.10.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.10.0.apk)
+### ⬇️ [Télécharger Musicat 2.11.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.11.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,10 +17,10 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.10.0
-Appli trois fois plus légère : 9 Mo au lieu de 26. Le moteur de traduction des paroles se télécharge maintenant tout seul, la première fois que tu t'en sers.
+## Nouveautés de la 2.11.0
+Story vidéo ultra plus rapide à fabriquer : les images restent dans la puce graphique du début à la fin, au lieu de faire des allers-retours. La vidéo « Ton année en musique » en profite aussi.
 
-Moins de batterie pendant l'écoute : écran éteint, l'appli réveille beaucoup moins souvent le téléphone, et presque plus du tout quand la musique est arrêtée.
+L'écran ne s'éteint plus pendant la fabrication.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -35,7 +35,7 @@ Moins de batterie pendant l'écoute : écran éteint, l'appli réveille beaucoup
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.9.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.9.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.10.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.10.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
