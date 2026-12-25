@@ -1,5 +1,13 @@
 # Musicat — toutes les nouveautés
 
+## 2.8.0
+
+Séries et playlists de vidéos : range tes vidéos dans l'ordre, la suivante se lance toute seule. Musicat retient celles que tu as vues et où reprendre.
+
+Les épisodes se rangent tout seuls par numéro (2 avant 10), et tu peux changer l'ordre à la main.
+
+« Choisir des vidéos » voit maintenant les vidéos arrivées pendant que l'appli était ouverte.
+
 ## 2.7.0
 
 Nouvel onglet Vidéos : choisis les vidéos de ton téléphone que tu veux dans Musicat, et regarde-les en plein écran ou dans une petite fenêtre par-dessus tes autres applis.
