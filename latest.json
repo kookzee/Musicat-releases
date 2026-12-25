@@ -1,11 +1,11 @@
 {
- "version": "2.6.0",
- "apk": "Musicat-2.6.0.apk",
- "size": 26424855,
- "sha256": "2b844d73276a6c65b2c8c55fdff5203942b03029a23d1bbe5470dd43479b3931",
- "notes": "Mini-jeux en 3D : un menu comme sur une console, la Grille rythmique et le Tunnel de lumière refaits de zéro, et les quiz sur une scène de concert.\n\nTon année en musique devient un petit film en 3D, avec ta musique et tes pochettes, à partager en vidéo ou en image. Ton mois et ton top du mois ont aussi leur affiche.\n\nParoles : des paroles en avance ou en retard se recalent en quelques secondes, sans rien télécharger. La synchro précise, elle, cherche où chaque mot est chanté : elle place même des paroles sans aucun temps. Relance-la sur tes titres encore décalés.\n\nWidgets redessinés, avec ta pochette fondue dans la carte.\n\nMoins de chauffe : en pause ou écran éteint, l'appli ne travaille presque plus.",
+ "version": "2.7.0",
+ "apk": "Musicat-2.7.0.apk",
+ "size": 26458519,
+ "sha256": "365bc7a33de5ffb4157a6721c2fbe3e4457cfa86dde049937113b3221d647fd8",
+ "notes": "Nouvel onglet Vidéos : choisis les vidéos de ton téléphone que tu veux dans Musicat, et regarde-les en plein écran ou dans une petite fenêtre par-dessus tes autres applis.\n\nNouvelle vidéo détectée : quand une vidéo arrive sur ton téléphone, l'accueil te demande si tu veux l'ajouter.\n\nUne nouvelle version de Musicat t'est maintenant annoncée à chaque lancement.\n\nPartage : il garde la musique que tu as choisie, même si la lecture passe à la suivante.",
  "previous": {
-  "version": "2.5.1",
-  "apk": "Musicat-2.5.1.apk"
+  "version": "2.6.0",
+  "apk": "Musicat-2.6.0.apk"
  }
 }

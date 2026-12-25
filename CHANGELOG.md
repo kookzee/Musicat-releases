@@ -1,5 +1,15 @@
 # Musicat — toutes les nouveautés
 
+## 2.7.0
+
+Nouvel onglet Vidéos : choisis les vidéos de ton téléphone que tu veux dans Musicat, et regarde-les en plein écran ou dans une petite fenêtre par-dessus tes autres applis.
+
+Nouvelle vidéo détectée : quand une vidéo arrive sur ton téléphone, l'accueil te demande si tu veux l'ajouter.
+
+Une nouvelle version de Musicat t'est maintenant annoncée à chaque lancement.
+
+Partage : il garde la musique que tu as choisie, même si la lecture passe à la suivante.
+
 ## 2.6.0
 
 Mini-jeux en 3D : un menu comme sur une console, la Grille rythmique et le Tunnel de lumière refaits de zéro, et les quiz sur une scène de concert.

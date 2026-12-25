@@ -1,6 +1,6 @@
 # Musicat — Règles de confidentialité
 
-*Dernière mise à jour : 19 décembre 2026 (réveil musical retiré)*
+*Dernière mise à jour : 25 décembre 2026 (onglet Vidéos)*
 
 Musicat est un lecteur de musique pour les fichiers audio stockés sur ton téléphone.
 **Pas de compte, pas de publicité, pas de mesure d'audience, pas de revente de données.**
@@ -42,6 +42,7 @@ sur « Envoyer » dans ton appli e-mail, et tu vois le contenu avant (version de
 ## Permissions
 
 - **Musique et audio** : lire tes fichiers audio.
+- **Vidéos** : l'onglet Vidéos et l'annonce des nouvelles vidéos, seulement si tu l'autorises. Tes vidéos restent sur ton téléphone.
 - **Notifications** : afficher la lecture en cours, le titre du jour et le résumé de la semaine.
 - **Caméra** : scanner un QR code (playlist ou « Écouter ensemble ») ; l'image est analysée sur le téléphone et n'est pas enregistrée.
 - **Afficher par-dessus les autres applis** : la bulle de lecture, seulement si tu l'actives.
