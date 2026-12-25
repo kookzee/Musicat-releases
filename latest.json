@@ -1,11 +1,11 @@
 {
- "version": "2.8.0",
- "apk": "Musicat-2.8.0.apk",
- "size": 26492071,
- "sha256": "687e705d93c0de27e48a14a125661e6674d47b45fc136b05ea45d753eb60f24e",
- "notes": "Séries et playlists de vidéos : range tes vidéos dans l'ordre, la suivante se lance toute seule. Musicat retient celles que tu as vues et où reprendre.\n\nLes épisodes se rangent tout seuls par numéro (2 avant 10), et tu peux changer l'ordre à la main.\n\n« Choisir des vidéos » voit maintenant les vidéos arrivées pendant que l'appli était ouverte.",
+ "version": "2.9.0",
+ "apk": "Musicat-2.9.0.apk",
+ "size": 26492327,
+ "sha256": "cfd0c4432005b6a5555e29b5495f17878d1a8abe5c5010c20cce64f7d747526b",
+ "notes": "Sélection de plusieurs vidéos, comme pour tes musiques : reste appuyé sur une vidéo, puis coche les autres.\n\nEnsuite tu peux les lire à la suite, les mettre dans une série, les marquer vues, les partager, les retirer de Musicat ou les supprimer du téléphone.",
  "previous": {
-  "version": "2.7.0",
-  "apk": "Musicat-2.7.0.apk"
+  "version": "2.8.0",
+  "apk": "Musicat-2.8.0.apk"
  }
 }

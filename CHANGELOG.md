@@ -1,5 +1,11 @@
 # Musicat — toutes les nouveautés
 
+## 2.9.0
+
+Sélection de plusieurs vidéos, comme pour tes musiques : reste appuyé sur une vidéo, puis coche les autres.
+
+Ensuite tu peux les lire à la suite, les mettre dans une série, les marquer vues, les partager, les retirer de Musicat ou les supprimer du téléphone.
+
 ## 2.8.0
 
 Séries et playlists de vidéos : range tes vidéos dans l'ordre, la suivante se lance toute seule. Musicat retient celles que tu as vues et où reprendre.

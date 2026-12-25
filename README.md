@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.8.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.8.0.apk)
+### ⬇️ [Télécharger Musicat 2.9.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.9.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,12 +17,10 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.8.0
-Séries et playlists de vidéos : range tes vidéos dans l'ordre, la suivante se lance toute seule. Musicat retient celles que tu as vues et où reprendre.
+## Nouveautés de la 2.9.0
+Sélection de plusieurs vidéos, comme pour tes musiques : reste appuyé sur une vidéo, puis coche les autres.
 
-Les épisodes se rangent tout seuls par numéro (2 avant 10), et tu peux changer l'ordre à la main.
-
-« Choisir des vidéos » voit maintenant les vidéos arrivées pendant que l'appli était ouverte.
+Ensuite tu peux les lire à la suite, les mettre dans une série, les marquer vues, les partager, les retirer de Musicat ou les supprimer du téléphone.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -37,7 +35,7 @@ Les épisodes se rangent tout seuls par numéro (2 avant 10), et tu peux changer
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.7.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.7.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.8.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.8.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
