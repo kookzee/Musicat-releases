@@ -18,7 +18,7 @@ sont enregistrés **uniquement sur ton téléphone**. Musicat ne les envoie à a
 | Corriger les infos d'un titre | musicbrainz.org | titre et artiste |
 | Fiche artiste (photo) | api.deezer.com | nom de l'artiste |
 | Trouver une pochette manquante | itunes.apple.com | artiste et nom de l'album |
-| Traduire des paroles | Google ML Kit | rien : seul le modèle de langue est téléchargé, la traduction se fait sur le téléphone |
+| Traduire des paroles | Google ML Kit | rien : le moteur (GitHub) et le modèle de langue sont téléchargés, la traduction se fait sur le téléphone |
 
 Ces services reçoivent aussi, comme pour tout site web, l'adresse IP de ton téléphone. Ils ont leurs propres règles de confidentialité.
 Aucun identifiant personnel (nom, e-mail, numéro de téléphone) n'est envoyé.

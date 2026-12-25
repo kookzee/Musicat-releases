@@ -1,11 +1,11 @@
 {
- "version": "2.9.0",
- "apk": "Musicat-2.9.0.apk",
- "size": 26492327,
- "sha256": "cfd0c4432005b6a5555e29b5495f17878d1a8abe5c5010c20cce64f7d747526b",
- "notes": "Sélection de plusieurs vidéos, comme pour tes musiques : reste appuyé sur une vidéo, puis coche les autres.\n\nEnsuite tu peux les lire à la suite, les mettre dans une série, les marquer vues, les partager, les retirer de Musicat ou les supprimer du téléphone.",
+ "version": "2.10.0",
+ "apk": "Musicat-2.10.0.apk",
+ "size": 9191064,
+ "sha256": "2b99294cc234885874e148a99e25bbb33736df08feb60c332c8719820afca1ed",
+ "notes": "Appli trois fois plus légère : 9 Mo au lieu de 26. Le moteur de traduction des paroles se télécharge maintenant tout seul, la première fois que tu t'en sers.\n\nMoins de batterie pendant l'écoute : écran éteint, l'appli réveille beaucoup moins souvent le téléphone, et presque plus du tout quand la musique est arrêtée.",
  "previous": {
-  "version": "2.8.0",
-  "apk": "Musicat-2.8.0.apk"
+  "version": "2.9.0",
+  "apk": "Musicat-2.9.0.apk"
  }
 }

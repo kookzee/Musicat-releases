@@ -1,5 +1,11 @@
 # Musicat — toutes les nouveautés
 
+## 2.10.0
+
+Appli trois fois plus légère : 9 Mo au lieu de 26. Le moteur de traduction des paroles se télécharge maintenant tout seul, la première fois que tu t'en sers.
+
+Moins de batterie pendant l'écoute : écran éteint, l'appli réveille beaucoup moins souvent le téléphone, et presque plus du tout quand la musique est arrêtée.
+
 ## 2.9.0
 
 Sélection de plusieurs vidéos, comme pour tes musiques : reste appuyé sur une vidéo, puis coche les autres.
