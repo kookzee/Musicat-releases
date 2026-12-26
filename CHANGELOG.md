@@ -1,5 +1,17 @@
 # Musicat — toutes les nouveautés
 
+## 2.12.0
+
+Story vidéo : elle se fabrique en arrière-plan. Tu peux quitter Musicat ou éteindre l'écran, une notification te prévient quand elle est prête. Pleine finesse partout.
+
+Partage sans paroles : la pochette reste en grand au milieu et bat avec la musique. Paroles non calées ou décalées : cale-les sans quitter le partage, ou choisis jusqu'à 4 lignes.
+
+Vidéos : le son continue écran éteint, vitesse de 0,5 à 2×, sous-titres, et tes séries sont dans la sauvegarde.
+
+Recherche : elle trouve tes vidéos, et « Voir plus » pour les paroles.
+
+Mode Ultra : un petit avertissement quand le téléphone chauffe.
+
 ## 2.11.0
 
 Story vidéo ultra plus rapide à fabriquer : les images restent dans la puce graphique du début à la fin, au lieu de faire des allers-retours. La vidéo « Ton année en musique » en profite aussi.
