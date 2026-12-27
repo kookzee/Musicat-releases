@@ -1,11 +1,11 @@
 {
- "version": "2.12.1",
- "apk": "Musicat-2.12.1.apk",
- "size": 9303161,
- "sha256": "0bbc525198a97f62de5604fd9302ab7a7657a5fbc473d659a00146b8b3bd1cb4",
- "notes": "Plantage corrigé : tapoter vite sur le dé de la story, ou sur un bouton qui disparaît, ne ferme plus l'appli.\n\nSynchro des paroles : elle continue vraiment quand tu quittes l'appli ou éteins l'écran, avec l'avancement en notification.\n\nAccueil : les vidéos que tu fabriques avec Partager ne sont plus annoncées comme nouvelles.\n\nVirée : touche la voiture pour le turbo, sans ouvrir les réglages.",
+ "version": "2.13.0",
+ "apk": "Musicat-2.13.0.apk",
+ "size": 9303613,
+ "sha256": "2b721db0bcf1a0151049d9197d0e89f464507b4be70a57f7aeff128fd3162736",
+ "notes": "Paroles introuvables ? Copie-les sur un site, puis touche « Coller les paroles ». Les lignes entre crochets s'enlèvent toutes seules.\n\nNouveau bouton « Caler tout seul » : ton téléphone place chaque ligne sur la musique. Tu peux toujours le faire toi-même, en rythme.",
  "previous": {
-  "version": "2.12.0",
-  "apk": "Musicat-2.12.0.apk"
+  "version": "2.12.1",
+  "apk": "Musicat-2.12.1.apk"
  }
 }

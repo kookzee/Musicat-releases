@@ -1,5 +1,11 @@
 # Musicat — toutes les nouveautés
 
+## 2.13.0
+
+Paroles introuvables ? Copie-les sur un site, puis touche « Coller les paroles ». Les lignes entre crochets s'enlèvent toutes seules.
+
+Nouveau bouton « Caler tout seul » : ton téléphone place chaque ligne sur la musique. Tu peux toujours le faire toi-même, en rythme.
+
 ## 2.12.1
 
 Plantage corrigé : tapoter vite sur le dé de la story, ou sur un bouton qui disparaît, ne ferme plus l'appli.

@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.12.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.12.1.apk)
+### ⬇️ [Télécharger Musicat 2.13.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.13.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,14 +17,10 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.12.1
-Plantage corrigé : tapoter vite sur le dé de la story, ou sur un bouton qui disparaît, ne ferme plus l'appli.
+## Nouveautés de la 2.13.0
+Paroles introuvables ? Copie-les sur un site, puis touche « Coller les paroles ». Les lignes entre crochets s'enlèvent toutes seules.
 
-Synchro des paroles : elle continue vraiment quand tu quittes l'appli ou éteins l'écran, avec l'avancement en notification.
-
-Accueil : les vidéos que tu fabriques avec Partager ne sont plus annoncées comme nouvelles.
-
-Virée : touche la voiture pour le turbo, sans ouvrir les réglages.
+Nouveau bouton « Caler tout seul » : ton téléphone place chaque ligne sur la musique. Tu peux toujours le faire toi-même, en rythme.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -39,7 +35,7 @@ Virée : touche la voiture pour le turbo, sans ouvrir les réglages.
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.12.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.12.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.12.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.12.1.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
