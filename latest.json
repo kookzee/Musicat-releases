@@ -1,11 +1,11 @@
 {
- "version": "2.13.0",
- "apk": "Musicat-2.13.0.apk",
- "size": 9303613,
- "sha256": "2b721db0bcf1a0151049d9197d0e89f464507b4be70a57f7aeff128fd3162736",
- "notes": "Paroles introuvables ? Copie-les sur un site, puis touche « Coller les paroles ». Les lignes entre crochets s'enlèvent toutes seules.\n\nNouveau bouton « Caler tout seul » : ton téléphone place chaque ligne sur la musique. Tu peux toujours le faire toi-même, en rythme.",
+ "version": "2.13.1",
+ "apk": "Musicat-2.13.1.apk",
+ "size": 9320277,
+ "sha256": "cdc1c2eb0f949012f0932a2866b9fd1b86a6727fe0721c2a10d0c4f3a434c09f",
+ "notes": "Quand Android ferme Musicat pendant ta musique (mémoire, plantage graphique…), l'appli retrouve maintenant la raison et te propose de l'envoyer.\n\nLe mail ne contient plus les vieux rapports déjà envoyés.\n\nUn risque de plantage écran éteint corrigé (synchro des paroles, fabrication de vidéo).",
  "previous": {
-  "version": "2.12.1",
-  "apk": "Musicat-2.12.1.apk"
+  "version": "2.13.0",
+  "apk": "Musicat-2.13.0.apk"
  }
 }

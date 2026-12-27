@@ -1,5 +1,13 @@
 # Musicat — toutes les nouveautés
 
+## 2.13.1
+
+Quand Android ferme Musicat pendant ta musique (mémoire, plantage graphique…), l'appli retrouve maintenant la raison et te propose de l'envoyer.
+
+Le mail ne contient plus les vieux rapports déjà envoyés.
+
+Un risque de plantage écran éteint corrigé (synchro des paroles, fabrication de vidéo).
+
 ## 2.13.0
 
 Paroles introuvables ? Copie-les sur un site, puis touche « Coller les paroles ». Les lignes entre crochets s'enlèvent toutes seules.

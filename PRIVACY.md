@@ -37,7 +37,8 @@ Comme tout serveur, il voit l'adresse IP des téléphones connectés ; elle n'es
 ## Rapport de plantage
 
 Si l'appli plante, elle peut te proposer d'envoyer le rapport par e-mail. Rien n'est envoyé sans que tu appuies
-sur « Envoyer » dans ton appli e-mail, et tu vois le contenu avant (version de l'appli, modèle du téléphone, erreur technique).
+sur « Envoyer » dans ton appli e-mail, et tu vois le contenu avant (version de l'appli, modèle du téléphone, erreur technique ou raison donnée par Android,
+mémoire utilisée, et ce que faisait l'appli : musique en cours, écran allumé, gros calcul ; jamais le nom de tes titres).
 
 ## Permissions
 
