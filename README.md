@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.12.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.12.0.apk)
+### ⬇️ [Télécharger Musicat 2.12.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.12.1.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,16 +17,14 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.12.0
-Story vidéo : elle se fabrique en arrière-plan. Tu peux quitter Musicat ou éteindre l'écran, une notification te prévient quand elle est prête. Pleine finesse partout.
+## Nouveautés de la 2.12.1
+Plantage corrigé : tapoter vite sur le dé de la story, ou sur un bouton qui disparaît, ne ferme plus l'appli.
 
-Partage sans paroles : la pochette reste en grand au milieu et bat avec la musique. Paroles non calées ou décalées : cale-les sans quitter le partage, ou choisis jusqu'à 4 lignes.
+Synchro des paroles : elle continue vraiment quand tu quittes l'appli ou éteins l'écran, avec l'avancement en notification.
 
-Vidéos : le son continue écran éteint, vitesse de 0,5 à 2×, sous-titres, et tes séries sont dans la sauvegarde.
+Accueil : les vidéos que tu fabriques avec Partager ne sont plus annoncées comme nouvelles.
 
-Recherche : elle trouve tes vidéos, et « Voir plus » pour les paroles.
-
-Mode Ultra : un petit avertissement quand le téléphone chauffe.
+Virée : touche la voiture pour le turbo, sans ouvrir les réglages.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -41,7 +39,7 @@ Mode Ultra : un petit avertissement quand le téléphone chauffe.
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.11.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.11.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.12.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.12.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

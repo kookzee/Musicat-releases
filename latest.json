@@ -1,11 +1,11 @@
 {
- "version": "2.12.0",
- "apk": "Musicat-2.12.0.apk",
- "size": 9242004,
- "sha256": "76901b02cf6a1c62583bd9ad27dfb7dcc6dc698a473db936b62d7f5e5e9d006b",
- "notes": "Story vidéo : elle se fabrique en arrière-plan. Tu peux quitter Musicat ou éteindre l'écran, une notification te prévient quand elle est prête. Pleine finesse partout.\n\nPartage sans paroles : la pochette reste en grand au milieu et bat avec la musique. Paroles non calées ou décalées : cale-les sans quitter le partage, ou choisis jusqu'à 4 lignes.\n\nVidéos : le son continue écran éteint, vitesse de 0,5 à 2×, sous-titres, et tes séries sont dans la sauvegarde.\n\nRecherche : elle trouve tes vidéos, et « Voir plus » pour les paroles.\n\nMode Ultra : un petit avertissement quand le téléphone chauffe.",
+ "version": "2.12.1",
+ "apk": "Musicat-2.12.1.apk",
+ "size": 9303161,
+ "sha256": "0bbc525198a97f62de5604fd9302ab7a7657a5fbc473d659a00146b8b3bd1cb4",
+ "notes": "Plantage corrigé : tapoter vite sur le dé de la story, ou sur un bouton qui disparaît, ne ferme plus l'appli.\n\nSynchro des paroles : elle continue vraiment quand tu quittes l'appli ou éteins l'écran, avec l'avancement en notification.\n\nAccueil : les vidéos que tu fabriques avec Partager ne sont plus annoncées comme nouvelles.\n\nVirée : touche la voiture pour le turbo, sans ouvrir les réglages.",
  "previous": {
-  "version": "2.11.0",
-  "apk": "Musicat-2.11.0.apk"
+  "version": "2.12.0",
+  "apk": "Musicat-2.12.0.apk"
  }
 }

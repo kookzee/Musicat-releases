@@ -1,5 +1,15 @@
 # Musicat — toutes les nouveautés
 
+## 2.12.1
+
+Plantage corrigé : tapoter vite sur le dé de la story, ou sur un bouton qui disparaît, ne ferme plus l'appli.
+
+Synchro des paroles : elle continue vraiment quand tu quittes l'appli ou éteins l'écran, avec l'avancement en notification.
+
+Accueil : les vidéos que tu fabriques avec Partager ne sont plus annoncées comme nouvelles.
+
+Virée : touche la voiture pour le turbo, sans ouvrir les réglages.
+
 ## 2.12.0
 
 Story vidéo : elle se fabrique en arrière-plan. Tu peux quitter Musicat ou éteindre l'écran, une notification te prévient quand elle est prête. Pleine finesse partout.
