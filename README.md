@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.13.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.13.1.apk)
+### ⬇️ [Télécharger Musicat 2.14.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.14.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,12 +17,18 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.13.1
-Quand Android ferme Musicat pendant ta musique (mémoire, plantage graphique…), l'appli retrouve maintenant la raison et te propose de l'envoyer.
+## Nouveautés de la 2.14.0
+Nouveau mini-jeu « Écho » : une grotte toute noire que ta musique éclaire. Glisse pour te faufiler, touche en rythme pour voir plus loin. Chaque chanson a sa grotte.
 
-Le mail ne contient plus les vieux rapports déjà envoyés.
+Mode Détente refait : trois modes (Détente, Rythme, Ultra) et dix visuels redessinés, plus doux et bien plus légers. Mandala, Virée, Odyssée, Voyage, Horloge et Respirer sont partis.
 
-Un risque de plantage écran éteint corrigé (synchro des paroles, fabrication de vidéo).
+Le fondu enchaîné ne coupe plus la fin des chansons ; son réglage est dans « Son ».
+
+Un fichier abîmé est sauté au lieu d'arrêter la musique, et la lecture reprend là où elle en était si Android ferme l'appli.
+
+Les podcasts ne se glissent plus dans l'aléatoire : mieux reconnus, et les fichiers de 20 min et plus restent à l'écart.
+
+Nouvelle page « Santé » dans les réglages, et un avertissement quand l'économie d'énergie simplifie les visuels.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -37,7 +43,7 @@ Un risque de plantage écran éteint corrigé (synchro des paroles, fabrication 
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.13.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.13.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.13.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.13.1.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

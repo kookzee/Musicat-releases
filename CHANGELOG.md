@@ -1,5 +1,19 @@
 # Musicat — toutes les nouveautés
 
+## 2.14.0
+
+Nouveau mini-jeu « Écho » : une grotte toute noire que ta musique éclaire. Glisse pour te faufiler, touche en rythme pour voir plus loin. Chaque chanson a sa grotte.
+
+Mode Détente refait : trois modes (Détente, Rythme, Ultra) et dix visuels redessinés, plus doux et bien plus légers. Mandala, Virée, Odyssée, Voyage, Horloge et Respirer sont partis.
+
+Le fondu enchaîné ne coupe plus la fin des chansons ; son réglage est dans « Son ».
+
+Un fichier abîmé est sauté au lieu d'arrêter la musique, et la lecture reprend là où elle en était si Android ferme l'appli.
+
+Les podcasts ne se glissent plus dans l'aléatoire : mieux reconnus, et les fichiers de 20 min et plus restent à l'écart.
+
+Nouvelle page « Santé » dans les réglages, et un avertissement quand l'économie d'énergie simplifie les visuels.
+
 ## 2.13.1
 
 Quand Android ferme Musicat pendant ta musique (mémoire, plantage graphique…), l'appli retrouve maintenant la raison et te propose de l'envoyer.

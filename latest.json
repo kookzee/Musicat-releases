@@ -1,11 +1,11 @@
 {
- "version": "2.13.1",
- "apk": "Musicat-2.13.1.apk",
- "size": 9320277,
- "sha256": "cdc1c2eb0f949012f0932a2866b9fd1b86a6727fe0721c2a10d0c4f3a434c09f",
- "notes": "Quand Android ferme Musicat pendant ta musique (mémoire, plantage graphique…), l'appli retrouve maintenant la raison et te propose de l'envoyer.\n\nLe mail ne contient plus les vieux rapports déjà envoyés.\n\nUn risque de plantage écran éteint corrigé (synchro des paroles, fabrication de vidéo).",
+ "version": "2.14.0",
+ "apk": "Musicat-2.14.0.apk",
+ "size": 9255046,
+ "sha256": "c786683c829f044d559bb9c6b2f9836a18b5b86df31a2058d26716f8b322d07c",
+ "notes": "Nouveau mini-jeu « Écho » : une grotte toute noire que ta musique éclaire. Glisse pour te faufiler, touche en rythme pour voir plus loin. Chaque chanson a sa grotte.\n\nMode Détente refait : trois modes (Détente, Rythme, Ultra) et dix visuels redessinés, plus doux et bien plus légers. Mandala, Virée, Odyssée, Voyage, Horloge et Respirer sont partis.\n\nLe fondu enchaîné ne coupe plus la fin des chansons ; son réglage est dans « Son ».\n\nUn fichier abîmé est sauté au lieu d'arrêter la musique, et la lecture reprend là où elle en était si Android ferme l'appli.\n\nLes podcasts ne se glissent plus dans l'aléatoire : mieux reconnus, et les fichiers de 20 min et plus restent à l'écart.\n\nNouvelle page « Santé » dans les réglages, et un avertissement quand l'économie d'énergie simplifie les visuels.",
  "previous": {
-  "version": "2.13.0",
-  "apk": "Musicat-2.13.0.apk"
+  "version": "2.13.1",
+  "apk": "Musicat-2.13.1.apk"
  }
 }
