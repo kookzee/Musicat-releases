@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.15.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.15.0.apk)
+### ⬇️ [Télécharger Musicat 2.15.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.15.1.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,14 +17,10 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.15.0
-Les dix visuels du mode Détente sont entièrement refaits : de la vraie eau, de l'encre, de la cire, de la soie… que tu déplaces, traverses et mélanges avec le doigt. Les réglages s'ouvrent avec le petit bouton en bas à droite.
+## Nouveautés de la 2.15.1
+Jouer, écouter ensemble et partager à distance passent par un nouveau serveur : tes amis doivent aussi avoir cette version pour te rejoindre à distance. En Wi-Fi, rien ne change.
 
-Un seul QR code pour partager une playlist, même très longue : l'autre téléphone vient chercher la liste et les musiques chez toi, tant que la fenêtre est ouverte. Il lui faut aussi cette version.
-
-Nouveau fichier .musicat : une playlist entière dans un seul fichier, avec ses musiques, leurs paroles et sa photo. Dans le menu ⋮ d'une playlist.
-
-L'import d'une liste .m3u ne tombe plus en panne quand un titre contient le signe %.
+Le partage à distance d'une longue playlist ne risque plus d'oublier des musiques.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -39,7 +35,7 @@ L'import d'une liste .m3u ne tombe plus en panne quand un titre contient le sign
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.14.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.14.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.15.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.15.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

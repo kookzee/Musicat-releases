@@ -1,5 +1,11 @@
 # Musicat — toutes les nouveautés
 
+## 2.15.1
+
+Jouer, écouter ensemble et partager à distance passent par un nouveau serveur : tes amis doivent aussi avoir cette version pour te rejoindre à distance. En Wi-Fi, rien ne change.
+
+Le partage à distance d'une longue playlist ne risque plus d'oublier des musiques.
+
 ## 2.15.0
 
 Les dix visuels du mode Détente sont entièrement refaits : de la vraie eau, de l'encre, de la cire, de la soie… que tu déplaces, traverses et mélanges avec le doigt. Les réglages s'ouvrent avec le petit bouton en bas à droite.
