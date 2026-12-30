@@ -1,5 +1,15 @@
 # Musicat — toutes les nouveautés
 
+## 2.15.0
+
+Les dix visuels du mode Détente sont entièrement refaits : de la vraie eau, de l'encre, de la cire, de la soie… que tu déplaces, traverses et mélanges avec le doigt. Les réglages s'ouvrent avec le petit bouton en bas à droite.
+
+Un seul QR code pour partager une playlist, même très longue : l'autre téléphone vient chercher la liste et les musiques chez toi, tant que la fenêtre est ouverte. Il lui faut aussi cette version.
+
+Nouveau fichier .musicat : une playlist entière dans un seul fichier, avec ses musiques, leurs paroles et sa photo. Dans le menu ⋮ d'une playlist.
+
+L'import d'une liste .m3u ne tombe plus en panne quand un titre contient le signe %.
+
 ## 2.14.0
 
 Nouveau mini-jeu « Écho » : une grotte toute noire que ta musique éclaire. Glisse pour te faufiler, touche en rythme pour voir plus loin. Chaque chanson a sa grotte.

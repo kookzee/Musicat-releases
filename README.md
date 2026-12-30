@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.14.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.14.0.apk)
+### ⬇️ [Télécharger Musicat 2.15.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.15.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,18 +17,14 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.14.0
-Nouveau mini-jeu « Écho » : une grotte toute noire que ta musique éclaire. Glisse pour te faufiler, touche en rythme pour voir plus loin. Chaque chanson a sa grotte.
+## Nouveautés de la 2.15.0
+Les dix visuels du mode Détente sont entièrement refaits : de la vraie eau, de l'encre, de la cire, de la soie… que tu déplaces, traverses et mélanges avec le doigt. Les réglages s'ouvrent avec le petit bouton en bas à droite.
 
-Mode Détente refait : trois modes (Détente, Rythme, Ultra) et dix visuels redessinés, plus doux et bien plus légers. Mandala, Virée, Odyssée, Voyage, Horloge et Respirer sont partis.
+Un seul QR code pour partager une playlist, même très longue : l'autre téléphone vient chercher la liste et les musiques chez toi, tant que la fenêtre est ouverte. Il lui faut aussi cette version.
 
-Le fondu enchaîné ne coupe plus la fin des chansons ; son réglage est dans « Son ».
+Nouveau fichier .musicat : une playlist entière dans un seul fichier, avec ses musiques, leurs paroles et sa photo. Dans le menu ⋮ d'une playlist.
 
-Un fichier abîmé est sauté au lieu d'arrêter la musique, et la lecture reprend là où elle en était si Android ferme l'appli.
-
-Les podcasts ne se glissent plus dans l'aléatoire : mieux reconnus, et les fichiers de 20 min et plus restent à l'écart.
-
-Nouvelle page « Santé » dans les réglages, et un avertissement quand l'économie d'énergie simplifie les visuels.
+L'import d'une liste .m3u ne tombe plus en panne quand un titre contient le signe %.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -43,7 +39,7 @@ Nouvelle page « Santé » dans les réglages, et un avertissement quand l'écon
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.13.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.13.1.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.14.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.14.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
