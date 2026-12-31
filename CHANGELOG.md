@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.4
+
+Téléphone couché : la barre A→Z montre 7 ou 8 lettres bien lisibles au lieu de 26 minuscules. La bande défile sous ton doigt jusqu'à Z, et suit la liste quand tu la fais défiler. Elle ne passe plus sous la caméra.
+
 ## 2.17.3
 
 Hornets : les stories, le fondu, le minuteur et les temps estimés suivent aussi l'unité choisie. L'unité reste Minutes tant que tu ne l'as pas changée.

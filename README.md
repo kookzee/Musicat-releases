@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.17.3](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.3.apk)
+### ⬇️ [Télécharger Musicat 2.17.4](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.4.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,14 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.17.3
-Hornets : les stories, le fondu, le minuteur et les temps estimés suivent aussi l'unité choisie. L'unité reste Minutes tant que tu ne l'as pas changée.
-
-Fini les « titre(s) » : Musicat écrit « 1 titre » ou « 12 titres », partout, en français comme en anglais.
-
-Publier sur LRCLIB : l'aperçu reste toujours en minutes et montre exactement la durée envoyée.
-
-Téléphone couché : dans le Mode Détente, le bouton pause est de retour et tout tient à l'écran. Le lecteur a une plus grande pochette, et le fond ne laisse plus voir ses coins.
+## Nouveautés de la 2.17.4
+Téléphone couché : la barre A→Z montre 7 ou 8 lettres bien lisibles au lieu de 26 minuscules. La bande défile sous ton doigt jusqu'à Z, et suit la liste quand tu la fais défiler. Elle ne passe plus sous la caméra.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -39,7 +33,7 @@ Téléphone couché : dans le Mode Détente, le bouton pause est de retour et to
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.17.2](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.2.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.17.3](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.3.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
