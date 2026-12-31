@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.17.11](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.11.apk)
+### ⬇️ [Télécharger Musicat 2.18.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.18.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,10 +17,16 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.17.11
-Écoutes mieux comptées : un titre écouté seul puis relancé compte à chaque fois. Avant, seule la première écoute était notée.
+## Nouveautés de la 2.18.0
+Son 8D refait pour le casque : la musique tourne pour de vrai autour de ta tête, et les basses restent au centre. Trois chemins, avec le rythme si tu veux, et un chat au casque qui montre où est le son : pose ton doigt autour de lui, le son va là où tu le mets. Il marche aussi sur les morceaux en mono.
 
-Une écoute n'est plus perdue si l'appli est fermée ou mise à jour en pleine lecture, elle apparaît tout de suite dans tes stats, et ce qui passe sur une enceinte ou une TV compte aussi.
+Écho de salle refait : trois vraies salles, et plus de coupure quand tu bouges le curseur. Allumer ou couper un effet ne claque plus.
+
+Les couleurs du lecteur viennent vraiment de la pochette : elles coulent comme de l'encre, la pochette éclaire autour d'elle, et au titre suivant la nouvelle couleur part de la pochette et gagne l'écran. Les pochettes en noir et blanc ne virent plus au rose.
+
+Pages d'album et d'artiste : la couleur monte jusqu'en haut de l'écran. Thème Ambiance : ses lueurs prennent les couleurs du titre en cours.
+
+Et aussi : les noms des mois du calendrier d'écoute ne sont plus coupés, et la sauvegarde de Google ne s'arrête plus quand l'IA des paroles est installée.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -35,7 +41,7 @@ Une écoute n'est plus perdue si l'appli est fermée ou mise à jour en pleine l
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.17.10](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.10.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.17.11](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.11.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

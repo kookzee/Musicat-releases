@@ -1,5 +1,17 @@
 # Musicat — toutes les nouveautés
 
+## 2.18.0
+
+Son 8D refait pour le casque : la musique tourne pour de vrai autour de ta tête, et les basses restent au centre. Trois chemins, avec le rythme si tu veux, et un chat au casque qui montre où est le son : pose ton doigt autour de lui, le son va là où tu le mets. Il marche aussi sur les morceaux en mono.
+
+Écho de salle refait : trois vraies salles, et plus de coupure quand tu bouges le curseur. Allumer ou couper un effet ne claque plus.
+
+Les couleurs du lecteur viennent vraiment de la pochette : elles coulent comme de l'encre, la pochette éclaire autour d'elle, et au titre suivant la nouvelle couleur part de la pochette et gagne l'écran. Les pochettes en noir et blanc ne virent plus au rose.
+
+Pages d'album et d'artiste : la couleur monte jusqu'en haut de l'écran. Thème Ambiance : ses lueurs prennent les couleurs du titre en cours.
+
+Et aussi : les noms des mois du calendrier d'écoute ne sont plus coupés, et la sauvegarde de Google ne s'arrête plus quand l'IA des paroles est installée.
+
 ## 2.17.11
 
 Écoutes mieux comptées : un titre écouté seul puis relancé compte à chaque fois. Avant, seule la première écoute était notée.

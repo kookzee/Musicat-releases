@@ -1,11 +1,11 @@
 {
- "version": "2.17.11",
- "apk": "Musicat-2.17.11.apk",
- "size": 10004066,
- "sha256": "d09e46c4eaf2eba3a4eee016a13b3550cb2bf242e77166da2d6096c218b55667",
- "notes": "Écoutes mieux comptées : un titre écouté seul puis relancé compte à chaque fois. Avant, seule la première écoute était notée.\n\nUne écoute n'est plus perdue si l'appli est fermée ou mise à jour en pleine lecture, elle apparaît tout de suite dans tes stats, et ce qui passe sur une enceinte ou une TV compte aussi.",
+ "version": "2.18.0",
+ "apk": "Musicat-2.18.0.apk",
+ "size": 10038758,
+ "sha256": "65fc4e97a304d642b89b9e636089d2388efad6f673d641e262acbfe2acdc056f",
+ "notes": "Son 8D refait pour le casque : la musique tourne pour de vrai autour de ta tête, et les basses restent au centre. Trois chemins, avec le rythme si tu veux, et un chat au casque qui montre où est le son : pose ton doigt autour de lui, le son va là où tu le mets. Il marche aussi sur les morceaux en mono.\n\nÉcho de salle refait : trois vraies salles, et plus de coupure quand tu bouges le curseur. Allumer ou couper un effet ne claque plus.\n\nLes couleurs du lecteur viennent vraiment de la pochette : elles coulent comme de l'encre, la pochette éclaire autour d'elle, et au titre suivant la nouvelle couleur part de la pochette et gagne l'écran. Les pochettes en noir et blanc ne virent plus au rose.\n\nPages d'album et d'artiste : la couleur monte jusqu'en haut de l'écran. Thème Ambiance : ses lueurs prennent les couleurs du titre en cours.\n\nEt aussi : les noms des mois du calendrier d'écoute ne sont plus coupés, et la sauvegarde de Google ne s'arrête plus quand l'IA des paroles est installée.",
  "previous": {
-  "version": "2.17.10",
-  "apk": "Musicat-2.17.10.apk"
+  "version": "2.17.11",
+  "apk": "Musicat-2.17.11.apk"
  }
 }
