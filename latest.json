@@ -1,11 +1,11 @@
 {
- "version": "2.17.10",
- "apk": "Musicat-2.17.10.apk",
- "size": 10003814,
- "sha256": "495e3fc4b2b11fd45ca197c29a4b7bff22b4c2b0dba462792f6ad8cafd0be2f3",
- "notes": "Animations plus fluides : une pochette glissée du doigt continue sur sa lancée au lieu de repasser par le centre, les pages s'enchaînent sans creux sombre, les noms d'onglets grandissent avec ton doigt, le lecteur se pose et se ferme sans à-coup, et les paroles défilent plus doucement.\n\nRappels : ton année, ton mois, le titre du jour et la sauvegarde automatique ne sont plus oubliés quand le téléphone redémarre.\n\nMessages : le nouveau remplace l'ancien tout de suite, ils ne s'empilent plus.\n\nCorrections : toucher le chat une fois de trop ne ferme plus son animation, la sauvegarde retient que tu as vu ton année, une mise à jour n'est plus prise pour un plantage, et quand tous tes titres sont masqués, l'appli te propose de les réafficher.",
+ "version": "2.17.11",
+ "apk": "Musicat-2.17.11.apk",
+ "size": 10004066,
+ "sha256": "d09e46c4eaf2eba3a4eee016a13b3550cb2bf242e77166da2d6096c218b55667",
+ "notes": "Écoutes mieux comptées : un titre écouté seul puis relancé compte à chaque fois. Avant, seule la première écoute était notée.\n\nUne écoute n'est plus perdue si l'appli est fermée ou mise à jour en pleine lecture, elle apparaît tout de suite dans tes stats, et ce qui passe sur une enceinte ou une TV compte aussi.",
  "previous": {
-  "version": "2.17.9",
-  "apk": "Musicat-2.17.9.apk"
+  "version": "2.17.10",
+  "apk": "Musicat-2.17.10.apk"
  }
 }

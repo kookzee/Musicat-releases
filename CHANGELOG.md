@@ -1,5 +1,11 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.11
+
+Écoutes mieux comptées : un titre écouté seul puis relancé compte à chaque fois. Avant, seule la première écoute était notée.
+
+Une écoute n'est plus perdue si l'appli est fermée ou mise à jour en pleine lecture, elle apparaît tout de suite dans tes stats, et ce qui passe sur une enceinte ou une TV compte aussi.
+
 ## 2.17.10
 
 Animations plus fluides : une pochette glissée du doigt continue sur sa lancée au lieu de repasser par le centre, les pages s'enchaînent sans creux sombre, les noms d'onglets grandissent avec ton doigt, le lecteur se pose et se ferme sans à-coup, et les paroles défilent plus doucement.
