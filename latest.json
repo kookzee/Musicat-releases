@@ -1,11 +1,11 @@
 {
- "version": "2.17.6",
- "apk": "Musicat-2.17.6.apk",
- "size": 9986298,
- "sha256": "2845b01b87a75bcef0f9ea00d32a78331576f5f3b595cf9e20b2eabf23bd5d92",
- "notes": "Correction : quand tu rouvres le lecteur après l'avoir baissé avec le doigt, la pochette s'envole de nouveau vers sa vraie place, au lieu d'atterrir sur les boutons.",
+ "version": "2.17.7",
+ "apk": "Musicat-2.17.7.apk",
+ "size": 9986346,
+ "sha256": "4e599e26c7c534a387b18266d0e3e97302494596308c10c0fa91b4becd75237c",
+ "notes": "Bibliothèque : les boutons rechercher, actualiser et menu sont maintenant en face du titre, au lieu de tomber entre le titre et les onglets.",
  "previous": {
-  "version": "2.17.5",
-  "apk": "Musicat-2.17.5.apk"
+  "version": "2.17.6",
+  "apk": "Musicat-2.17.6.apk"
  }
 }

@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.17.6](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.6.apk)
+### ⬇️ [Télécharger Musicat 2.17.7](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.7.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.17.6
-Correction : quand tu rouvres le lecteur après l'avoir baissé avec le doigt, la pochette s'envole de nouveau vers sa vraie place, au lieu d'atterrir sur les boutons.
+## Nouveautés de la 2.17.7
+Bibliothèque : les boutons rechercher, actualiser et menu sont maintenant en face du titre, au lieu de tomber entre le titre et les onglets.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Correction : quand tu rouvres le lecteur après l'avoir baissé avec le doigt, l
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.17.5](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.5.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.17.6](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.6.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

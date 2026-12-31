@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.7
+
+Bibliothèque : les boutons rechercher, actualiser et menu sont maintenant en face du titre, au lieu de tomber entre le titre et les onglets.
+
 ## 2.17.6
 
 Correction : quand tu rouvres le lecteur après l'avoir baissé avec le doigt, la pochette s'envole de nouveau vers sa vraie place, au lieu d'atterrir sur les boutons.
