@@ -1,11 +1,11 @@
 {
- "version": "2.17.4",
- "apk": "Musicat-2.17.4.apk",
- "size": 9986174,
- "sha256": "1b74cdc41719348a58f747507b9b8e1e5ab2ea46c97d7b4cc95d48285c1d112e",
- "notes": "Téléphone couché : la barre A→Z montre 7 ou 8 lettres bien lisibles au lieu de 26 minuscules. La bande défile sous ton doigt jusqu'à Z, et suit la liste quand tu la fais défiler. Elle ne passe plus sous la caméra.",
+ "version": "2.17.5",
+ "apk": "Musicat-2.17.5.apk",
+ "size": 9986238,
+ "sha256": "3247abe7f2f46225ff0f065b1328617699afb38b484818167e0af8b3ec4179fa",
+ "notes": "Quand tu baisses le lecteur, ta liste apparaît derrière au lieu d'un fond sombre. Un léger voile s'éclaircit à mesure que tu descends.",
  "previous": {
-  "version": "2.17.3",
-  "apk": "Musicat-2.17.3.apk"
+  "version": "2.17.4",
+  "apk": "Musicat-2.17.4.apk"
  }
 }

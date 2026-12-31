@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.17.4](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.4.apk)
+### ⬇️ [Télécharger Musicat 2.17.5](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.5.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,8 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.17.4
-Téléphone couché : la barre A→Z montre 7 ou 8 lettres bien lisibles au lieu de 26 minuscules. La bande défile sous ton doigt jusqu'à Z, et suit la liste quand tu la fais défiler. Elle ne passe plus sous la caméra.
+## Nouveautés de la 2.17.5
+Quand tu baisses le lecteur, ta liste apparaît derrière au lieu d'un fond sombre. Un léger voile s'éclaircit à mesure que tu descends.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ Téléphone couché : la barre A→Z montre 7 ou 8 lettres bien lisibles au lieu
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.17.3](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.3.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.17.4](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.4.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

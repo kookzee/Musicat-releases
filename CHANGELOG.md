@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.5
+
+Quand tu baisses le lecteur, ta liste apparaît derrière au lieu d'un fond sombre. Un léger voile s'éclaircit à mesure que tu descends.
+
 ## 2.17.4
 
 Téléphone couché : la barre A→Z montre 7 ou 8 lettres bien lisibles au lieu de 26 minuscules. La bande défile sous ton doigt jusqu'à Z, et suit la liste quand tu la fais défiler. Elle ne passe plus sous la caméra.
