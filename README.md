@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.17.9](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.9.apk)
+### ⬇️ [Télécharger Musicat 2.17.10](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.10.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,14 +17,14 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.17.9
-1er janvier : « Ton année en musique » s'affiche d'abord, et « Ton mois en musique » arrive une fois l'année vue. « Plus tard » ne la fait plus disparaître : elle reste sur l'accueil.
+## Nouveautés de la 2.17.10
+Animations plus fluides : une pochette glissée du doigt continue sur sa lancée au lieu de repasser par le centre, les pages s'enchaînent sans creux sombre, les noms d'onglets grandissent avec ton doigt, le lecteur se pose et se ferme sans à-coup, et les paroles défilent plus doucement.
 
-Correction : ouvrir Musicat le 1er janvier avant 10 h ne supprime plus la notification de ton année.
+Rappels : ton année, ton mois, le titre du jour et la sauvegarde automatique ne sont plus oubliés quand le téléphone redémarre.
 
-Easter egg du chat : les messages « Encore 3, 2, 1 » se remplacent au lieu de s'empiler, et disparaissent quand l'animation démarre.
+Messages : le nouveau remplace l'ancien tout de suite, ils ne s'empilent plus.
 
-Statistiques : un artiste dont le nom regroupait tous les autres ne revient plus quand le titre est supprimé.
+Corrections : toucher le chat une fois de trop ne ferme plus son animation, la sauvegarde retient que tu as vu ton année, une mise à jour n'est plus prise pour un plantage, et quand tous tes titres sont masqués, l'appli te propose de les réafficher.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -39,7 +39,7 @@ Statistiques : un artiste dont le nom regroupait tous les autres ne revient plus
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.17.8](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.8.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.17.9](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.9.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

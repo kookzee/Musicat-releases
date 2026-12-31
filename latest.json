@@ -1,11 +1,11 @@
 {
- "version": "2.17.9",
- "apk": "Musicat-2.17.9.apk",
- "size": 9986830,
- "sha256": "0c1be08e4ab2453701f6300dbc70ca66129be27ea0a1aabc90a33e10a224dd80",
- "notes": "1er janvier : « Ton année en musique » s'affiche d'abord, et « Ton mois en musique » arrive une fois l'année vue. « Plus tard » ne la fait plus disparaître : elle reste sur l'accueil.\n\nCorrection : ouvrir Musicat le 1er janvier avant 10 h ne supprime plus la notification de ton année.\n\nEaster egg du chat : les messages « Encore 3, 2, 1 » se remplacent au lieu de s'empiler, et disparaissent quand l'animation démarre.\n\nStatistiques : un artiste dont le nom regroupait tous les autres ne revient plus quand le titre est supprimé.",
+ "version": "2.17.10",
+ "apk": "Musicat-2.17.10.apk",
+ "size": 10003814,
+ "sha256": "495e3fc4b2b11fd45ca197c29a4b7bff22b4c2b0dba462792f6ad8cafd0be2f3",
+ "notes": "Animations plus fluides : une pochette glissée du doigt continue sur sa lancée au lieu de repasser par le centre, les pages s'enchaînent sans creux sombre, les noms d'onglets grandissent avec ton doigt, le lecteur se pose et se ferme sans à-coup, et les paroles défilent plus doucement.\n\nRappels : ton année, ton mois, le titre du jour et la sauvegarde automatique ne sont plus oubliés quand le téléphone redémarre.\n\nMessages : le nouveau remplace l'ancien tout de suite, ils ne s'empilent plus.\n\nCorrections : toucher le chat une fois de trop ne ferme plus son animation, la sauvegarde retient que tu as vu ton année, une mise à jour n'est plus prise pour un plantage, et quand tous tes titres sont masqués, l'appli te propose de les réafficher.",
  "previous": {
-  "version": "2.17.8",
-  "apk": "Musicat-2.17.8.apk"
+  "version": "2.17.9",
+  "apk": "Musicat-2.17.9.apk"
  }
 }
