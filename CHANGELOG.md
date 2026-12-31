@@ -1,5 +1,17 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.1
+
+Le mode Ultra devient un vrai spectacle en 3D : un trou noir vers lequel plonger, un ciel d'aurores au-dessus d'un chalet, des gouttes de verre à lancer, un saut dans l'hyperespace, ta pochette en concert, et 12 000 lucioles qui dessinent un chat, un cœur… ou ta pochette. Tout s'embrase sur les drops.
+
+Titres masqués : garde le doigt posé dans le vide de la bibliothèque pour les retrouver et les réafficher, un par un ou tous d'un coup.
+
+Les vidéos de story pèsent environ deux fois moins lourd.
+
+Accueil : plus de lettre rognée sous les pochettes, et le bouton lecture du Titre du jour est bien rond.
+
+Publier des paroles sur LRCLIB ne peut plus échouer sans raison.
+
 ## 2.16.0
 
 Duel, « Écouter ensemble » et le partage de playlists sont maintenant chiffrés d'un téléphone à l'autre : même le relais ne peut rien lire. Tes amis doivent aussi avoir cette version pour jouer avec toi.

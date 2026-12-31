@@ -1,11 +1,11 @@
 {
- "version": "2.16.0",
- "apk": "Musicat-2.16.0.apk",
- "size": 9951026,
- "sha256": "87de9a589196d3ebf5efed1d8cbb2052a7b288b9e3664db81346f47a727ff2de",
- "notes": "Duel, « Écouter ensemble » et le partage de playlists sont maintenant chiffrés d'un téléphone à l'autre : même le relais ne peut rien lire. Tes amis doivent aussi avoir cette version pour jouer avec toi.\n\nParoles : la couleur glisse en douceur sur la ligne chantée. Garde le doigt sur une ligne pour la recaler en tapant à chaque mot, au ralenti si tu veux. Les lignes mal coupées se réparent toutes seules, et tu peux publier tes paroles sur LRCLIB.\n\nMode Détente : l'aurore, la galaxie et la pochette sont refaites. On revient aux visuels d'origine, plus légers ; Vagues, Nébuleuse, Néon et Vortex s'en vont.\n\nNouvelle page Confidentialité : tout ce que l'appli contacte, et de quoi le couper.\n\nPlus aucun libellé coupé, même en très grande police.",
+ "version": "2.17.1",
+ "apk": "Musicat-2.17.1.apk",
+ "size": 9985202,
+ "sha256": "5291f04d3cfca60166203f7aa9df88faf81054cda484d4621b227ce704760fe6",
+ "notes": "Le mode Ultra devient un vrai spectacle en 3D : un trou noir vers lequel plonger, un ciel d'aurores au-dessus d'un chalet, des gouttes de verre à lancer, un saut dans l'hyperespace, ta pochette en concert, et 12 000 lucioles qui dessinent un chat, un cœur… ou ta pochette. Tout s'embrase sur les drops.\n\nTitres masqués : garde le doigt posé dans le vide de la bibliothèque pour les retrouver et les réafficher, un par un ou tous d'un coup.\n\nLes vidéos de story pèsent environ deux fois moins lourd.\n\nAccueil : plus de lettre rognée sous les pochettes, et le bouton lecture du Titre du jour est bien rond.\n\nPublier des paroles sur LRCLIB ne peut plus échouer sans raison.",
  "previous": {
-  "version": "2.15.1",
-  "apk": "Musicat-2.15.1.apk"
+  "version": "2.16.0",
+  "apk": "Musicat-2.16.0.apk"
  }
 }

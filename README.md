@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.16.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.16.0.apk)
+### ⬇️ [Télécharger Musicat 2.17.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.1.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,16 +17,16 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.16.0
-Duel, « Écouter ensemble » et le partage de playlists sont maintenant chiffrés d'un téléphone à l'autre : même le relais ne peut rien lire. Tes amis doivent aussi avoir cette version pour jouer avec toi.
+## Nouveautés de la 2.17.1
+Le mode Ultra devient un vrai spectacle en 3D : un trou noir vers lequel plonger, un ciel d'aurores au-dessus d'un chalet, des gouttes de verre à lancer, un saut dans l'hyperespace, ta pochette en concert, et 12 000 lucioles qui dessinent un chat, un cœur… ou ta pochette. Tout s'embrase sur les drops.
 
-Paroles : la couleur glisse en douceur sur la ligne chantée. Garde le doigt sur une ligne pour la recaler en tapant à chaque mot, au ralenti si tu veux. Les lignes mal coupées se réparent toutes seules, et tu peux publier tes paroles sur LRCLIB.
+Titres masqués : garde le doigt posé dans le vide de la bibliothèque pour les retrouver et les réafficher, un par un ou tous d'un coup.
 
-Mode Détente : l'aurore, la galaxie et la pochette sont refaites. On revient aux visuels d'origine, plus légers ; Vagues, Nébuleuse, Néon et Vortex s'en vont.
+Les vidéos de story pèsent environ deux fois moins lourd.
 
-Nouvelle page Confidentialité : tout ce que l'appli contacte, et de quoi le couper.
+Accueil : plus de lettre rognée sous les pochettes, et le bouton lecture du Titre du jour est bien rond.
 
-Plus aucun libellé coupé, même en très grande police.
+Publier des paroles sur LRCLIB ne peut plus échouer sans raison.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -41,7 +41,7 @@ Plus aucun libellé coupé, même en très grande police.
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.15.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.15.1.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.16.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.16.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
