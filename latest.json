@@ -1,11 +1,11 @@
 {
- "version": "2.15.1",
- "apk": "Musicat-2.15.1.apk",
- "size": 9306906,
- "sha256": "8649c65389081b864eca0fadaa77dc8645a2a9a32ac4802732cafa384a0c43a3",
- "notes": "Jouer, écouter ensemble et partager à distance passent par un nouveau serveur : tes amis doivent aussi avoir cette version pour te rejoindre à distance. En Wi-Fi, rien ne change.\n\nLe partage à distance d'une longue playlist ne risque plus d'oublier des musiques.",
+ "version": "2.16.0",
+ "apk": "Musicat-2.16.0.apk",
+ "size": 9951026,
+ "sha256": "87de9a589196d3ebf5efed1d8cbb2052a7b288b9e3664db81346f47a727ff2de",
+ "notes": "Duel, « Écouter ensemble » et le partage de playlists sont maintenant chiffrés d'un téléphone à l'autre : même le relais ne peut rien lire. Tes amis doivent aussi avoir cette version pour jouer avec toi.\n\nParoles : la couleur glisse en douceur sur la ligne chantée. Garde le doigt sur une ligne pour la recaler en tapant à chaque mot, au ralenti si tu veux. Les lignes mal coupées se réparent toutes seules, et tu peux publier tes paroles sur LRCLIB.\n\nMode Détente : l'aurore, la galaxie et la pochette sont refaites. On revient aux visuels d'origine, plus légers ; Vagues, Nébuleuse, Néon et Vortex s'en vont.\n\nNouvelle page Confidentialité : tout ce que l'appli contacte, et de quoi le couper.\n\nPlus aucun libellé coupé, même en très grande police.",
  "previous": {
-  "version": "2.15.0",
-  "apk": "Musicat-2.15.0.apk"
+  "version": "2.15.1",
+  "apk": "Musicat-2.15.1.apk"
  }
 }

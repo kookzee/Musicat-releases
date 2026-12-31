@@ -1,6 +1,6 @@
 # Musicat — Règles de confidentialité
 
-*Dernière mise à jour : 25 décembre 2026 (onglet Vidéos)*
+*Dernière mise à jour : 31 décembre 2026 (échanges chiffrés, publication de paroles)*
 
 Musicat est un lecteur de musique pour les fichiers audio stockés sur ton téléphone.
 **Pas de compte, pas de publicité, pas de mesure d'audience, pas de revente de données.**
@@ -14,25 +14,36 @@ sont enregistrés **uniquement sur ton téléphone**. Musicat ne les envoie à a
 
 | Fonction | Service | Ce qui est envoyé |
 |---|---|---|
-| Paroles | lrclib.net | titre, artiste, album et durée du morceau |
+| Chercher des paroles | lrclib.net | titre, artiste, album et durée du morceau |
+| Publier tes paroles | lrclib.net | titre, artiste, album, durée et texte des paroles, **seulement si tu appuies sur « Publier » et confirmes**. Elles deviennent publiques et LRCLIB ne propose pas de les effacer. Ton pseudo et ta musique ne partent pas |
 | Corriger les infos d'un titre | musicbrainz.org | titre et artiste |
 | Fiche artiste (photo) | api.deezer.com | nom de l'artiste |
 | Trouver une pochette manquante | itunes.apple.com | artiste et nom de l'album |
-| Traduire des paroles | Google ML Kit | rien : le moteur (GitHub) et le modèle de langue sont téléchargés, la traduction se fait sur le téléphone |
+| Traduire des paroles | GitHub, Google ML Kit | rien sur tes paroles : le moteur et le modèle de langue sont téléchargés, la traduction se fait sur le téléphone |
+| Caler les paroles tout seul | huggingface.co | rien : l'IA est téléchargée une fois, ta musique est écoutée sur ton téléphone |
+| Jouer ou écouter à distance | node01.eternodes.fr (relais Musicat) | des données chiffrées qu'il ne peut pas lire (voir plus bas) |
+| Enceintes et TV (Cast) | Google | la musique et son titre, à l'appareil que tu choisis sur ton Wi-Fi, sans chiffrement |
+| Mises à jour | GitHub | rien sur toi : l'appli demande le numéro de la dernière version |
+| Scanner un QR code | services Google du téléphone | l'image reste sur le téléphone ; Google peut compter l'utilisation de son scanner |
+| Sauvegarde d'Android | Google | si tu l'as activée : les réglages et données de l'appli, sur ton compte Google, jamais ta musique |
 
 Ces services reçoivent aussi, comme pour tout site web, l'adresse IP de ton téléphone. Ils ont leurs propres règles de confidentialité.
-Aucun identifiant personnel (nom, e-mail, numéro de téléphone) n'est envoyé.
+Aucun identifiant personnel (nom, e-mail, numéro de téléphone) ne leur est envoyé par Musicat.
+
+Dans l'appli, Paramètres › Confidentialité montre cette liste et permet de couper la plupart de ces services.
 
 ## Fonctions sur ton Wi-Fi local
 
 « Écouter ensemble », le duel de blind test, l'envoi de playlists et la diffusion vers une enceinte ou une TV
 fonctionnent **directement entre appareils de ton réseau Wi-Fi**, sans passer par un serveur.
+Duel, « Écouter ensemble » et partage de playlists sont **chiffrés d'un téléphone à l'autre** ; les autres appareils
+du Wi-Fi voient seulement que tu proposes une partie, avec ton pseudo. Vers une enceinte ou une TV, le son n'est pas chiffré.
 
 **Jouer ou écouter à distance** : quand tu lances une partie de duel ou une session « Écouter ensemble »,
 l'appli demande aussi un code à distance au relais Musicat (node01.eternodes.fr). Si un ami tape ce code,
-vos échanges (messages de la partie, son des extraits, titres écoutés ensemble) passent par ce relais.
-Le relais les transmet tels quels, sans les lire ni les enregistrer, et oublie le code dès la fin de la partie.
-Comme tout serveur, il voit l'adresse IP des téléphones connectés ; elle n'est pas enregistrée.
+vos échanges passent par ce relais, **chiffrés d'un téléphone à l'autre** : les clés sont créées sur les téléphones,
+le relais ne les reçoit jamais et ne peut donc rien lire. Il les transmet sans les enregistrer et oublie le code dès la fin de la partie.
+Comme tout serveur, il voit les adresses IP, les horaires, le code de la partie, le nombre de connexions et la quantité de données.
 
 ## Rapport de plantage
 

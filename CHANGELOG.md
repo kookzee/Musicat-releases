@@ -1,5 +1,17 @@
 # Musicat — toutes les nouveautés
 
+## 2.16.0
+
+Duel, « Écouter ensemble » et le partage de playlists sont maintenant chiffrés d'un téléphone à l'autre : même le relais ne peut rien lire. Tes amis doivent aussi avoir cette version pour jouer avec toi.
+
+Paroles : la couleur glisse en douceur sur la ligne chantée. Garde le doigt sur une ligne pour la recaler en tapant à chaque mot, au ralenti si tu veux. Les lignes mal coupées se réparent toutes seules, et tu peux publier tes paroles sur LRCLIB.
+
+Mode Détente : l'aurore, la galaxie et la pochette sont refaites. On revient aux visuels d'origine, plus légers ; Vagues, Nébuleuse, Néon et Vortex s'en vont.
+
+Nouvelle page Confidentialité : tout ce que l'appli contacte, et de quoi le couper.
+
+Plus aucun libellé coupé, même en très grande police.
+
 ## 2.15.1
 
 Jouer, écouter ensemble et partager à distance passent par un nouveau serveur : tes amis doivent aussi avoir cette version pour te rejoindre à distance. En Wi-Fi, rien ne change.
