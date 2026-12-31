@@ -1,5 +1,9 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.6
+
+Correction : quand tu rouvres le lecteur après l'avoir baissé avec le doigt, la pochette s'envole de nouveau vers sa vraie place, au lieu d'atterrir sur les boutons.
+
 ## 2.17.5
 
 Quand tu baisses le lecteur, ta liste apparaît derrière au lieu d'un fond sombre. Un léger voile s'éclaircit à mesure que tu descends.

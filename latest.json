@@ -1,11 +1,11 @@
 {
- "version": "2.17.5",
- "apk": "Musicat-2.17.5.apk",
- "size": 9986238,
- "sha256": "3247abe7f2f46225ff0f065b1328617699afb38b484818167e0af8b3ec4179fa",
- "notes": "Quand tu baisses le lecteur, ta liste apparaît derrière au lieu d'un fond sombre. Un léger voile s'éclaircit à mesure que tu descends.",
+ "version": "2.17.6",
+ "apk": "Musicat-2.17.6.apk",
+ "size": 9986298,
+ "sha256": "2845b01b87a75bcef0f9ea00d32a78331576f5f3b595cf9e20b2eabf23bd5d92",
+ "notes": "Correction : quand tu rouvres le lecteur après l'avoir baissé avec le doigt, la pochette s'envole de nouveau vers sa vraie place, au lieu d'atterrir sur les boutons.",
  "previous": {
-  "version": "2.17.4",
-  "apk": "Musicat-2.17.4.apk"
+  "version": "2.17.5",
+  "apk": "Musicat-2.17.5.apk"
  }
 }
