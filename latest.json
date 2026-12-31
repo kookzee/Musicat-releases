@@ -1,11 +1,11 @@
 {
- "version": "2.17.2",
- "apk": "Musicat-2.17.2.apk",
- "size": 9985678,
- "sha256": "621447fe67ff35ef78e2f0052aa2cec1d9af57cff0d153ada955f12406313db6",
- "notes": "Partage en story avec le visuel Pochette : une seule pochette au début, elle revient toujours de face au lieu de rester sur son dos noir, le titre est lisible, et de vraies fontaines d'étincelles montent du bord de la scène.\n\nNouvelle unité de temps : Paramètres › Affichage › Unité de temps, pour tout voir en Hornets (1 Hn = 30 secondes, donc 2:29 devient 4,97 Hn). Seul l'affichage change.\n\nDans les listes, un nom d'artiste trop long ne cache plus la durée.\n\nPage d'un artiste : plus de lettre rognée sous les albums.",
+ "version": "2.17.3",
+ "apk": "Musicat-2.17.3.apk",
+ "size": 9986022,
+ "sha256": "25c8d2150d00900ff6048df40e15e474c9f684e1b1a3ea744c8405d08ec1c9c0",
+ "notes": "Hornets : les stories, le fondu, le minuteur et les temps estimés suivent aussi l'unité choisie. L'unité reste Minutes tant que tu ne l'as pas changée.\n\nFini les « titre(s) » : Musicat écrit « 1 titre » ou « 12 titres », partout, en français comme en anglais.\n\nPublier sur LRCLIB : l'aperçu reste toujours en minutes et montre exactement la durée envoyée.\n\nTéléphone couché : dans le Mode Détente, le bouton pause est de retour et tout tient à l'écran. Le lecteur a une plus grande pochette, et le fond ne laisse plus voir ses coins.",
  "previous": {
-  "version": "2.17.1",
-  "apk": "Musicat-2.17.1.apk"
+  "version": "2.17.2",
+  "apk": "Musicat-2.17.2.apk"
  }
 }

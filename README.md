@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.17.2](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.2.apk)
+### ⬇️ [Télécharger Musicat 2.17.3](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.3.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,14 +17,14 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.17.2
-Partage en story avec le visuel Pochette : une seule pochette au début, elle revient toujours de face au lieu de rester sur son dos noir, le titre est lisible, et de vraies fontaines d'étincelles montent du bord de la scène.
+## Nouveautés de la 2.17.3
+Hornets : les stories, le fondu, le minuteur et les temps estimés suivent aussi l'unité choisie. L'unité reste Minutes tant que tu ne l'as pas changée.
 
-Nouvelle unité de temps : Paramètres › Affichage › Unité de temps, pour tout voir en Hornets (1 Hn = 30 secondes, donc 2:29 devient 4,97 Hn). Seul l'affichage change.
+Fini les « titre(s) » : Musicat écrit « 1 titre » ou « 12 titres », partout, en français comme en anglais.
 
-Dans les listes, un nom d'artiste trop long ne cache plus la durée.
+Publier sur LRCLIB : l'aperçu reste toujours en minutes et montre exactement la durée envoyée.
 
-Page d'un artiste : plus de lettre rognée sous les albums.
+Téléphone couché : dans le Mode Détente, le bouton pause est de retour et tout tient à l'écran. Le lecteur a une plus grande pochette, et le fond ne laisse plus voir ses coins.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -39,7 +39,7 @@ Page d'un artiste : plus de lettre rognée sous les albums.
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.17.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.1.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.17.2](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.2.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.

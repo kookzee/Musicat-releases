@@ -1,5 +1,15 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.3
+
+Hornets : les stories, le fondu, le minuteur et les temps estimés suivent aussi l'unité choisie. L'unité reste Minutes tant que tu ne l'as pas changée.
+
+Fini les « titre(s) » : Musicat écrit « 1 titre » ou « 12 titres », partout, en français comme en anglais.
+
+Publier sur LRCLIB : l'aperçu reste toujours en minutes et montre exactement la durée envoyée.
+
+Téléphone couché : dans le Mode Détente, le bouton pause est de retour et tout tient à l'écran. Le lecteur a une plus grande pochette, et le fond ne laisse plus voir ses coins.
+
 ## 2.17.2
 
 Partage en story avec le visuel Pochette : une seule pochette au début, elle revient toujours de face au lieu de rester sur son dos noir, le titre est lisible, et de vraies fontaines d'étincelles montent du bord de la scène.
