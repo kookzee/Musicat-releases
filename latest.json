@@ -1,11 +1,11 @@
 {
- "version": "2.17.7",
- "apk": "Musicat-2.17.7.apk",
- "size": 9986346,
- "sha256": "4e599e26c7c534a387b18266d0e3e97302494596308c10c0fa91b4becd75237c",
- "notes": "Bibliothèque : les boutons rechercher, actualiser et menu sont maintenant en face du titre, au lieu de tomber entre le titre et les onglets.",
+ "version": "2.17.8",
+ "apk": "Musicat-2.17.8.apk",
+ "size": 9986438,
+ "sha256": "22d9cfb2663e4db115fb55b5205b26856469d038f68b248d8923c235ebf0d4f9",
+ "notes": "Correction : le titre « Musicat » et le nombre de titres ne restent plus minuscules après avoir fait défiler la bibliothèque.\n\nLecteur : plus de cadre clair autour de la pochette quand tu penches le téléphone.\n\nUn titre dont le fichier répète ses artistes collés ensemble n'affiche plus d'artiste en trop.",
  "previous": {
-  "version": "2.17.6",
-  "apk": "Musicat-2.17.6.apk"
+  "version": "2.17.7",
+  "apk": "Musicat-2.17.7.apk"
  }
 }

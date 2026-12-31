@@ -1,5 +1,13 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.8
+
+Correction : le titre « Musicat » et le nombre de titres ne restent plus minuscules après avoir fait défiler la bibliothèque.
+
+Lecteur : plus de cadre clair autour de la pochette quand tu penches le téléphone.
+
+Un titre dont le fichier répète ses artistes collés ensemble n'affiche plus d'artiste en trop.
+
 ## 2.17.7
 
 Bibliothèque : les boutons rechercher, actualiser et menu sont maintenant en face du titre, au lieu de tomber entre le titre et les onglets.

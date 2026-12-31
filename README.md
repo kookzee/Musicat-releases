@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.17.7](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.7.apk)
+### ⬇️ [Télécharger Musicat 2.17.8](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.8.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,8 +17,12 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.17.7
-Bibliothèque : les boutons rechercher, actualiser et menu sont maintenant en face du titre, au lieu de tomber entre le titre et les onglets.
+## Nouveautés de la 2.17.8
+Correction : le titre « Musicat » et le nombre de titres ne restent plus minuscules après avoir fait défiler la bibliothèque.
+
+Lecteur : plus de cadre clair autour de la pochette quand tu penches le téléphone.
+
+Un titre dont le fichier répète ses artistes collés ensemble n'affiche plus d'artiste en trop.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -33,7 +37,7 @@ Bibliothèque : les boutons rechercher, actualiser et menu sont maintenant en fa
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.17.6](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.6.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.17.7](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.7.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
