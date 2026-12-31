@@ -1,5 +1,15 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.9
+
+1er janvier : « Ton année en musique » s'affiche d'abord, et « Ton mois en musique » arrive une fois l'année vue. « Plus tard » ne la fait plus disparaître : elle reste sur l'accueil.
+
+Correction : ouvrir Musicat le 1er janvier avant 10 h ne supprime plus la notification de ton année.
+
+Easter egg du chat : les messages « Encore 3, 2, 1 » se remplacent au lieu de s'empiler, et disparaissent quand l'animation démarre.
+
+Statistiques : un artiste dont le nom regroupait tous les autres ne revient plus quand le titre est supprimé.
+
 ## 2.17.8
 
 Correction : le titre « Musicat » et le nombre de titres ne restent plus minuscules après avoir fait défiler la bibliothèque.
