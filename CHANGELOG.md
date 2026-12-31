@@ -1,5 +1,15 @@
 # Musicat — toutes les nouveautés
 
+## 2.17.2
+
+Partage en story avec le visuel Pochette : une seule pochette au début, elle revient toujours de face au lieu de rester sur son dos noir, le titre est lisible, et de vraies fontaines d'étincelles montent du bord de la scène.
+
+Nouvelle unité de temps : Paramètres › Affichage › Unité de temps, pour tout voir en Hornets (1 Hn = 30 secondes, donc 2:29 devient 4,97 Hn). Seul l'affichage change.
+
+Dans les listes, un nom d'artiste trop long ne cache plus la durée.
+
+Page d'un artiste : plus de lettre rognée sous les albums.
+
 ## 2.17.1
 
 Le mode Ultra devient un vrai spectacle en 3D : un trou noir vers lequel plonger, un ciel d'aurores au-dessus d'un chalet, des gouttes de verre à lancer, un saut dans l'hyperespace, ta pochette en concert, et 12 000 lucioles qui dessinent un chat, un cœur… ou ta pochette. Tout s'embrase sur les drops.

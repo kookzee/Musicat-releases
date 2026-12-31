@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.17.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.1.apk)
+### ⬇️ [Télécharger Musicat 2.17.2](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.2.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,16 +17,14 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.17.1
-Le mode Ultra devient un vrai spectacle en 3D : un trou noir vers lequel plonger, un ciel d'aurores au-dessus d'un chalet, des gouttes de verre à lancer, un saut dans l'hyperespace, ta pochette en concert, et 12 000 lucioles qui dessinent un chat, un cœur… ou ta pochette. Tout s'embrase sur les drops.
+## Nouveautés de la 2.17.2
+Partage en story avec le visuel Pochette : une seule pochette au début, elle revient toujours de face au lieu de rester sur son dos noir, le titre est lisible, et de vraies fontaines d'étincelles montent du bord de la scène.
 
-Titres masqués : garde le doigt posé dans le vide de la bibliothèque pour les retrouver et les réafficher, un par un ou tous d'un coup.
+Nouvelle unité de temps : Paramètres › Affichage › Unité de temps, pour tout voir en Hornets (1 Hn = 30 secondes, donc 2:29 devient 4,97 Hn). Seul l'affichage change.
 
-Les vidéos de story pèsent environ deux fois moins lourd.
+Dans les listes, un nom d'artiste trop long ne cache plus la durée.
 
-Accueil : plus de lettre rognée sous les pochettes, et le bouton lecture du Titre du jour est bien rond.
-
-Publier des paroles sur LRCLIB ne peut plus échouer sans raison.
+Page d'un artiste : plus de lettre rognée sous les albums.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -41,7 +39,7 @@ Publier des paroles sur LRCLIB ne peut plus échouer sans raison.
 <img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.16.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.16.0.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.17.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.17.1.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
