@@ -1,11 +1,11 @@
 {
- "version": "2.18.0",
- "apk": "Musicat-2.18.0.apk",
- "size": 10038758,
- "sha256": "65fc4e97a304d642b89b9e636089d2388efad6f673d641e262acbfe2acdc056f",
- "notes": "Son 8D refait pour le casque : la musique tourne pour de vrai autour de ta tête, et les basses restent au centre. Trois chemins, avec le rythme si tu veux, et un chat au casque qui montre où est le son : pose ton doigt autour de lui, le son va là où tu le mets. Il marche aussi sur les morceaux en mono.\n\nÉcho de salle refait : trois vraies salles, et plus de coupure quand tu bouges le curseur. Allumer ou couper un effet ne claque plus.\n\nLes couleurs du lecteur viennent vraiment de la pochette : elles coulent comme de l'encre, la pochette éclaire autour d'elle, et au titre suivant la nouvelle couleur part de la pochette et gagne l'écran. Les pochettes en noir et blanc ne virent plus au rose.\n\nPages d'album et d'artiste : la couleur monte jusqu'en haut de l'écran. Thème Ambiance : ses lueurs prennent les couleurs du titre en cours.\n\nEt aussi : les noms des mois du calendrier d'écoute ne sont plus coupés, et la sauvegarde de Google ne s'arrête plus quand l'IA des paroles est installée.",
+ "version": "2.18.1",
+ "apk": "Musicat-2.18.1.apk",
+ "size": 10055714,
+ "sha256": "a587a2161f157c37e7afd8ae7814fbbb24d507ed88e484095b831a336575b8b1",
+ "notes": "Le chalet de l'aurore (mode Ultra, stories et images à partager) est refait en vrai relief : murs en rondins, neige épaisse et bosselée sur le toit, fenêtres qui vacillent comme un feu de cheminée, fumée fine, sapins enneigés et reflet dans le lac. La neige prend les couleurs de l'aurore et change avec elle.\n\nDans les stories et les images à partager, il se place à côté du titre, des paroles et du QR code : jamais derrière.\n\nEffets en direct, Son 8D : Lent, Normal et Rapide restent ensemble, et « Avec le rythme » a sa propre ligne avec un interrupteur. Tes réglages sont gardés.",
  "previous": {
-  "version": "2.17.11",
-  "apk": "Musicat-2.17.11.apk"
+  "version": "2.18.0",
+  "apk": "Musicat-2.18.0.apk"
  }
 }

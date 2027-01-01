@@ -1,5 +1,13 @@
 # Musicat — toutes les nouveautés
 
+## 2.18.1
+
+Le chalet de l'aurore (mode Ultra, stories et images à partager) est refait en vrai relief : murs en rondins, neige épaisse et bosselée sur le toit, fenêtres qui vacillent comme un feu de cheminée, fumée fine, sapins enneigés et reflet dans le lac. La neige prend les couleurs de l'aurore et change avec elle.
+
+Dans les stories et les images à partager, il se place à côté du titre, des paroles et du QR code : jamais derrière.
+
+Effets en direct, Son 8D : Lent, Normal et Rapide restent ensemble, et « Avec le rythme » a sa propre ligne avec un interrupteur. Tes réglages sont gardés.
+
 ## 2.18.0
 
 Son 8D refait pour le casque : la musique tourne pour de vrai autour de ta tête, et les basses restent au centre. Trois chemins, avec le rythme si tu veux, et un chat au casque qui montre où est le son : pose ton doigt autour de lui, le son va là où tu le mets. Il marche aussi sur les morceaux en mono.
