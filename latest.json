@@ -1,11 +1,11 @@
 {
- "version": "2.18.1",
- "apk": "Musicat-2.18.1.apk",
- "size": 10055714,
- "sha256": "a587a2161f157c37e7afd8ae7814fbbb24d507ed88e484095b831a336575b8b1",
- "notes": "Le chalet de l'aurore (mode Ultra, stories et images à partager) est refait en vrai relief : murs en rondins, neige épaisse et bosselée sur le toit, fenêtres qui vacillent comme un feu de cheminée, fumée fine, sapins enneigés et reflet dans le lac. La neige prend les couleurs de l'aurore et change avec elle.\n\nDans les stories et les images à partager, il se place à côté du titre, des paroles et du QR code : jamais derrière.\n\nEffets en direct, Son 8D : Lent, Normal et Rapide restent ensemble, et « Avec le rythme » a sa propre ligne avec un interrupteur. Tes réglages sont gardés.",
+ "version": "2.19.0",
+ "apk": "Musicat-2.19.0.apk",
+ "size": 10204322,
+ "sha256": "e982b3641732b89221f9f82de13a8e7faff72ad473c7a51206b8261e8cdc5617",
+ "notes": "Nouveau mini-jeu « Coup de patte » : des coussinets en néon à toucher pile en rythme, aux couleurs de la pochette. La partie est créée sur ton téléphone à partir de n'importe lequel de tes titres, calée sur ses vrais coups (basse, caisse claire, voix).\n\nTrois gestes : le coussinet à taper, la pelote à suivre du doigt et le vinyle à faire tourner. Quatre niveaux : Chaton, Chat, Tigre et Radiance. Quand il y a au moins trois cibles à l'écran, des numéros disent par laquelle commencer.\n\nParfait, Bien ou Raté, combo, précision, note de D à S et record par titre. Avec un casque Bluetooth, un petit test trouve le retard du son tout seul.\n\nLe mini-jeu « Écho » est retiré.",
  "previous": {
-  "version": "2.18.0",
-  "apk": "Musicat-2.18.0.apk"
+  "version": "2.18.1",
+  "apk": "Musicat-2.18.1.apk"
  }
 }

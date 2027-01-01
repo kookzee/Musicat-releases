@@ -1,5 +1,15 @@
 # Musicat — toutes les nouveautés
 
+## 2.19.0
+
+Nouveau mini-jeu « Coup de patte » : des coussinets en néon à toucher pile en rythme, aux couleurs de la pochette. La partie est créée sur ton téléphone à partir de n'importe lequel de tes titres, calée sur ses vrais coups (basse, caisse claire, voix).
+
+Trois gestes : le coussinet à taper, la pelote à suivre du doigt et le vinyle à faire tourner. Quatre niveaux : Chaton, Chat, Tigre et Radiance. Quand il y a au moins trois cibles à l'écran, des numéros disent par laquelle commencer.
+
+Parfait, Bien ou Raté, combo, précision, note de D à S et record par titre. Avec un casque Bluetooth, un petit test trouve le retard du son tout seul.
+
+Le mini-jeu « Écho » est retiré.
+
 ## 2.18.1
 
 Le chalet de l'aurore (mode Ultra, stories et images à partager) est refait en vrai relief : murs en rondins, neige épaisse et bosselée sur le toit, fenêtres qui vacillent comme un feu de cheminée, fumée fine, sapins enneigés et reflet dans le lac. La neige prend les couleurs de l'aurore et change avec elle.
