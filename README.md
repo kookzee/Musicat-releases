@@ -36,7 +36,7 @@ Le mini-jeu « Écho » est retiré.
 - 👥 **Écouter ensemble** avec tes potes sur le même Wi-Fi
 - 🎨 Thèmes sombre, OLED et clair, couleurs de la pochette, widgets, bulle, Android Auto
 
-<img src="images/games.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
+<img src="images/coup-de-patte.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
 Si une mise à jour pose problème : télécharge **[Musicat 2.18.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.18.1.apk)**
