@@ -1,6 +1,6 @@
 # Musicat — Règles de confidentialité
 
-*Dernière mise à jour : 31 décembre 2026 (échanges chiffrés, publication de paroles)*
+*Dernière mise à jour : 2 janvier 2027 (ordre des albums, traduction directe)*
 
 Musicat est un lecteur de musique pour les fichiers audio stockés sur ton téléphone.
 **Pas de compte, pas de publicité, pas de mesure d'audience, pas de revente de données.**
@@ -18,8 +18,9 @@ sont enregistrés **uniquement sur ton téléphone**. Musicat ne les envoie à a
 | Publier tes paroles | lrclib.net | titre, artiste, album, durée et texte des paroles, **seulement si tu appuies sur « Publier » et confirmes**. Elles deviennent publiques et LRCLIB ne propose pas de les effacer. Ton pseudo et ta musique ne partent pas |
 | Corriger les infos d'un titre | musicbrainz.org | titre et artiste |
 | Fiche artiste (photo) | api.deezer.com | nom de l'artiste |
+| Ordre des albums | api.deezer.com | artiste, album et titre, seulement pour les albums dont tes fichiers ne donnent pas l'ordre |
 | Trouver une pochette manquante | itunes.apple.com | artiste et nom de l'album |
-| Traduire des paroles | GitHub, Google ML Kit | rien sur tes paroles : le moteur et le modèle de langue sont téléchargés, la traduction se fait sur le téléphone |
+| Traduire des paroles | GitHub, Google ML Kit, huggingface.co | rien sur tes paroles : le moteur et le modèle de langue sont téléchargés, la traduction se fait sur le téléphone |
 | Caler les paroles tout seul | huggingface.co | rien : l'IA est téléchargée une fois, ta musique est écoutée sur ton téléphone |
 | Jouer ou écouter à distance | node01.eternodes.fr (relais Musicat) | des données chiffrées qu'il ne peut pas lire (voir plus bas) |
 | Enceintes et TV (Cast) | Google | la musique et son titre, à l'appareil que tu choisis sur ton Wi-Fi, sans chiffrement |

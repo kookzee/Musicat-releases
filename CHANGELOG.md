@@ -1,5 +1,19 @@
 # Musicat — toutes les nouveautés
 
+## 2.20.0
+
+Nouvel écran Partager : ta scène en grand, une touche sur Snapchat, WhatsApp, Instagram ou TikTok, et la vidéo part toute seule. Tu choisis aussi le moment d'un titre sans paroles.
+
+Paroles : traduction directe vers le français depuis l'espagnol, l'italien, l'allemand, le néerlandais, le roumain et le russe (« tu » reste « tu »), et tu peux corriger une ligne en gardant le doigt dessus. En collant des paroles, les « (x2) » se dupliquent et les lignes en double sont signalées. Santé de ma musique vérifie aussi que tu as les paroles de la bonne chanson.
+
+Albums dans l'ordre officiel : lu dans tes fichiers, sinon cherché sur Deezer, ou rangé à la main avec ≡.
+
+Nouvelle bulle flottante aux couleurs de la pochette, avec la ligne du temps et les favoris.
+
+Accueil à ta façon (reste appuyé dessus), nouveaux badges, réglages du son avec un nom, records et partage de note pour « Coup de patte », et des listes qui s'effacent en douceur.
+
+Corrigé : un plantage « Musicat s'est arrêté », les images écrasées sur Snapchat, et des paroles d'une autre chanson prises par erreur.
+
 ## 2.19.0
 
 Nouveau mini-jeu « Coup de patte » : des coussinets en néon à toucher pile en rythme, aux couleurs de la pochette. La partie est créée sur ton téléphone à partir de n'importe lequel de tes titres, calée sur ses vrais coups (basse, caisse claire, voix).

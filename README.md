@@ -4,7 +4,7 @@
 **Le lecteur de musique pour les MP3 de ton téléphone.** Pas de compte, pas de pub, pas d'abonnement.
 Ta musique et tes stats restent chez toi.
 
-### ⬇️ [Télécharger Musicat 2.19.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.19.0.apk)
+### ⬇️ [Télécharger Musicat 2.20.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.20.0.apk)
 
 <img src="images/library.jpg" width="200"> <img src="images/player.jpg" width="200"> <img src="images/stats.jpg" width="200"> <img src="images/wrapped.jpg" width="200">
 
@@ -17,14 +17,18 @@ Pour installer chez un pote, fais-lui scanner ce QR code avec l'appareil photo :
 
 <img src="images/qr.png" width="160">
 
-## Nouveautés de la 2.19.0
-Nouveau mini-jeu « Coup de patte » : des coussinets en néon à toucher pile en rythme, aux couleurs de la pochette. La partie est créée sur ton téléphone à partir de n'importe lequel de tes titres, calée sur ses vrais coups (basse, caisse claire, voix).
+## Nouveautés de la 2.20.0
+Nouvel écran Partager : ta scène en grand, une touche sur Snapchat, WhatsApp, Instagram ou TikTok, et la vidéo part toute seule. Tu choisis aussi le moment d'un titre sans paroles.
 
-Trois gestes : le coussinet à taper, la pelote à suivre du doigt et le vinyle à faire tourner. Quatre niveaux : Chaton, Chat, Tigre et Radiance. Quand il y a au moins trois cibles à l'écran, des numéros disent par laquelle commencer.
+Paroles : traduction directe vers le français depuis l'espagnol, l'italien, l'allemand, le néerlandais, le roumain et le russe (« tu » reste « tu »), et tu peux corriger une ligne en gardant le doigt dessus. En collant des paroles, les « (x2) » se dupliquent et les lignes en double sont signalées. Santé de ma musique vérifie aussi que tu as les paroles de la bonne chanson.
 
-Parfait, Bien ou Raté, combo, précision, note de D à S et record par titre. Avec un casque Bluetooth, un petit test trouve le retard du son tout seul.
+Albums dans l'ordre officiel : lu dans tes fichiers, sinon cherché sur Deezer, ou rangé à la main avec ≡.
 
-Le mini-jeu « Écho » est retiré.
+Nouvelle bulle flottante aux couleurs de la pochette, avec la ligne du temps et les favoris.
+
+Accueil à ta façon (reste appuyé dessus), nouveaux badges, réglages du son avec un nom, records et partage de note pour « Coup de patte », et des listes qui s'effacent en douceur.
+
+Corrigé : un plantage « Musicat s'est arrêté », les images écrasées sur Snapchat, et des paroles d'une autre chanson prises par erreur.
 
 👉 [Toutes les nouveautés, version par version](CHANGELOG.md)
 
@@ -39,7 +43,7 @@ Le mini-jeu « Écho » est retiré.
 <img src="images/coup-de-patte.jpg" width="200"> <img src="images/together.jpg" width="200"> <img src="images/relaxCover.jpg" width="200"> <img src="images/libraryLight.jpg" width="200">
 
 ## Revenir à la version d'avant
-Si une mise à jour pose problème : télécharge **[Musicat 2.18.1](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.18.1.apk)**
+Si une mise à jour pose problème : télécharge **[Musicat 2.19.0](https://github.com/kookzee/Musicat-releases/raw/main/Musicat-2.19.0.apk)**
 
 ⚠️ Android refuse d'installer une version plus ancienne par-dessus une plus récente. Il faut donc :
 1. Dans Musicat : **Réglages › Sauvegarde et dépannage › Sauvegarder**, et range le fichier dans Téléchargements ou Drive.
