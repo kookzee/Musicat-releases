@@ -1,5 +1,17 @@
 # Musicat — toutes les nouveautés
 
+## 2.20.1
+
+Story vidéo refaite : l'aperçu en grand, 14 ambiances de couleurs, et ton texte à ton style (13 polices, couleurs, néon, contour, relief, majuscules).
+
+Nouvelle langue : Français (Québec), avec une version polie. Elle ne se met jamais toute seule, choisis-la dans Réglages › Affichage.
+
+Paroles : « *glitches* » devient un vrai effet, les mots tremblent en rose et vert ; les autres indications entre étoiles s'affichent en petit et en italique.
+
+Touche le nom d'un artiste dans le lecteur, les paroles ou un album : son profil s'ouvre.
+
+Corrigé : les petits mots (« le », « toi ») sont trouvés dans les paroles, plus de vide au-dessus du clavier dans la recherche, plus de premier mot allumé tout seul pendant l'intro, paroles lisibles au centre d'Hyperespace, et le cercle d'avancement d'une vidéo ne cache plus la scène.
+
 ## 2.20.0
 
 Nouvel écran Partager : ta scène en grand, une touche sur Snapchat, WhatsApp, Instagram ou TikTok, et la vidéo part toute seule. Tu choisis aussi le moment d'un titre sans paroles.
